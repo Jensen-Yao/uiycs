@@ -324,7 +324,7 @@ printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
 - Startup: ~120 ms (loads `index/index.json`, 1.7 MB).
 - First `kind=font` call: +40 ms (fonts index, 273 KB). Cached after.
 - First `kind=icon` call: +90 ms (icons index, 1.3 MB). Cached after.
-- Steady-state lookups: sub-millisecond over 685 packs / 6,307 icon names.
+- Steady-state lookups: sub-millisecond over 7,834 packs / 6,499 icon names.
 
-The icon matcher scans all 6,307 keys per query and stops collecting after `limit × 6`
+The icon matcher scans all 6,499 keys per query and stops collecting after `limit × 6`
 candidates. That bound is what keeps an empty-ish query from walking the whole map.

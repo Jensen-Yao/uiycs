@@ -38,3 +38,6 @@ Thumbs.db
 
 # temp subset char list
 _chars.txt
+
+# the taste skill's working notes for the landing page (shots, crops, plans)
+.taste-skill/

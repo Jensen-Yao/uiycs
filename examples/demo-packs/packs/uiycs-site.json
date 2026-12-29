@@ -1,35 +1,35 @@
 {
- "name": "uiycs landing",
+ "name": "uiycs",
  "slug": "uiycs-site",
  "platform": "web",
- "tagline": "本地 UI 参考与设计素材库：685 个真实产品、217 个字体族、6,307 个图标名、750 段动效，经 MCP 提供，查询时完全离线。",
- "theme": "Landing page",
- "site": "https://jensen-yao.github.io/uiycs/",
- "lang": "zh-CN",
- "capturedAt": "2026-11-11T07:22:44.607873+00:00",
+ "tagline": "7,834 个真实产品的截图放在本地磁盘上，agent 通过一个 MCP 服务来查，拿到的是带许可的真实文件。",
+ "theme": "Local UI reference library for coding agents",
+ "site": "http://127.0.0.1:8765/index.html",
+ "lang": "zh-Hans",
+ "capturedAt": "2026-12-29T23:45:50.997837+00:00",
  "colors": [
   {
-   "hex": "#141413",
+   "hex": "#0B0C0E",
    "role": "Text"
   },
   {
-   "hex": "#5C5A54",
+   "hex": "#FCFCFC",
    "role": "Text"
   },
   {
-   "hex": "#8C8880",
+   "hex": "#4A4A4A",
    "role": "Text"
   },
   {
-   "hex": "#FAF9F5",
+   "hex": "#B7B7B7",
+   "role": "Text"
+  },
+  {
+   "hex": "#E8E8E8",
    "role": "Surface"
   },
   {
-   "hex": "#D97757",
-   "role": "Text"
-  },
-  {
-   "hex": "#E9E6DC",
+   "hex": "#0A18D1",
    "role": "Surface"
   }
  ],
@@ -38,84 +38,84 @@
   "source": "computed-style+dom",
   "palette": [
    {
-    "hex": "#141413",
+    "hex": "#0B0C0E",
     "role": "Text"
    },
    {
-    "hex": "#5C5A54",
+    "hex": "#FCFCFC",
     "role": "Text"
    },
    {
-    "hex": "#8C8880",
+    "hex": "#4A4A4A",
     "role": "Text"
    },
    {
-    "hex": "#FAF9F5",
+    "hex": "#B7B7B7",
+    "role": "Text"
+   },
+   {
+    "hex": "#E8E8E8",
     "role": "Surface"
    },
    {
-    "hex": "#D97757",
-    "role": "Text"
-   },
-   {
-    "hex": "#E9E6DC",
+    "hex": "#0A18D1",
     "role": "Surface"
    }
   ],
   "typography": [
    {
     "role": "Heading",
-    "family": "Sentient, \"uiycs Serif SC\", \"Noto Serif SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, Georgia, \"Times New Roman\", serif",
-    "size": 52,
+    "family": "\"Funnel Display\", \"Noto Sans SC\", system-ui, sans-serif",
+    "size": 74.24,
     "weight": 400,
-    "lineHeight": 64.48,
-    "letterSpacing": -0.52
+    "lineHeight": 75.72,
+    "letterSpacing": -1.48
    },
    {
     "role": "Subheading",
-    "family": "Sentient, \"uiycs Serif SC\", \"Noto Serif SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, Georgia, \"Times New Roman\", serif",
-    "size": 35,
+    "family": "\"Funnel Display\", \"Noto Sans SC\", system-ui, sans-serif",
+    "size": 49.92,
     "weight": 400,
-    "lineHeight": 46.2,
-    "letterSpacing": -0.17
+    "lineHeight": 53.91,
+    "letterSpacing": -0.4
    },
    {
     "role": "Body",
-    "family": "\"Instrument Sans\", \"uiycs Sans SC\", \"Noto Sans SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
-    "size": 17.5,
+    "family": "\"Funnel Sans\", \"Noto Sans SC\", system-ui, sans-serif",
+    "size": 19.2,
     "weight": 400,
-    "lineHeight": 32.38,
+    "lineHeight": 27.84,
     "letterSpacing": null
    },
    {
     "role": "Button",
-    "family": "\"Instrument Sans\", \"uiycs Sans SC\", \"Noto Sans SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
-    "size": 15,
+    "family": "\"Funnel Sans\", \"Noto Sans SC\", system-ui, sans-serif",
+    "size": 14,
     "weight": 500,
-    "lineHeight": 25.5,
+    "lineHeight": 16.8,
     "letterSpacing": null
    },
    {
     "role": "Nav",
-    "family": "\"Instrument Sans\", \"uiycs Sans SC\", \"Noto Sans SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
-    "size": 16,
-    "weight": 700,
-    "lineHeight": 27.2,
-    "letterSpacing": -0.16
+    "family": "\"Funnel Display\", \"Noto Sans SC\", system-ui, sans-serif",
+    "size": 20,
+    "weight": 400,
+    "lineHeight": 31,
+    "letterSpacing": -0.4
    }
   ],
   "geometry": {
-   "headingWidth": 556,
+   "headingWidth": 631,
    "headingBox": {
-    "width": 556,
-    "height": 129,
-    "x": 80
+    "width": 631,
+    "height": 151,
+    "x": 40
    },
-   "buttonShape": "99px",
+   "buttonShape": "10px",
    "buttonBox": {
-    "width": 131,
-    "height": 46,
-    "x": 80
+    "width": 82,
+    "height": 36,
+    "x": 1158
    },
    "contentWidth": 1280,
    "viewportWidth": 1280,
@@ -137,21 +137,43 @@
   ]
  },
  "capture": {
-  "capturedAt": "2026-11-11T07:22:44.607910+00:00",
-  "pageHeight": 2745,
+  "capturedAt": "2026-12-29T23:45:50.997865+00:00",
+  "pageHeight": 7212,
   "sections": [
    {
     "id": "section-01",
-    "title": "一个 agent 被要求\"把这个界面做得像个真产品\"时，通常是自己发明一套设计语汇，而不是去看一套。",
-    "text": "uiycs 工具 数据 安装 仓库 Star 模型上下文协议 · stdio · 无需账号 先看见 真的 再动手。 一个 agent 被要求\"把这个界面做得像个真产品\"时，通常是自己发明一套设计语汇，而不是去看一套。 uiycs 给它 685 个真实产品的截屏、真实的排版比例与配色，217 个带许可文件的字体族， 6,307 个图标名和 750 段动效——全部从本地磁盘，经一个 MCP server 提供。 开始使用 查看源码 685 个采集参考里的三个 — 真实产品，不是模板 685 参考包 217 字体族 6,307 图标名 750 动效",
+    "title": "Agent 先看见真的，再动手。",
+    "text": "uiycs 为什么 规模 工具 采集 安装 查看安装 Agent 先看见真的，再动手。 7,834 个真实产品的截图，放在本地磁盘上，agent 通过 MCP 来查。 agent 发出的查询 billing settings 查看安装 GitHub 仓库 查询时不联网",
     "lines": [
      {
       "text": "uiycs",
       "box": {
-       "x": 80,
-       "y": 18,
-       "width": 70,
-       "height": 27
+       "x": 40,
+       "y": 16,
+       "width": 79,
+       "height": 31
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "为什么",
+      "box": {
+       "x": 497,
+       "y": 13,
+       "width": 42,
+       "height": 38
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "规模",
+      "box": {
+       "x": 571,
+       "y": 13,
+       "width": 28,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
@@ -159,21 +181,21 @@
      {
       "text": "工具",
       "box": {
-       "x": 538,
-       "y": 20,
-       "width": 29,
-       "height": 25
+       "x": 631,
+       "y": 13,
+       "width": 28,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "数据",
+      "text": "采集",
       "box": {
-       "x": 593,
-       "y": 20,
-       "width": 29,
-       "height": 25
+       "x": 691,
+       "y": 13,
+       "width": 28,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
@@ -181,233 +203,420 @@
      {
       "text": "安装",
       "box": {
-       "x": 648,
-       "y": 20,
-       "width": 29,
-       "height": 25
+       "x": 751,
+       "y": 13,
+       "width": 28,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "仓库",
+      "text": "查看安装",
       "box": {
-       "x": 703,
-       "y": 20,
-       "width": 29,
-       "height": 25
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "Star",
-      "box": {
-       "x": 1120,
+       "x": 1158,
        "y": 14,
-       "width": 80,
+       "width": 82,
        "height": 36
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "模型上下文协议 · stdio · 无需账号",
+      "text": "Agent 先看见真的，再动手。",
       "box": {
-       "x": 80,
-       "y": 149,
-       "width": 225,
-       "height": 35
+       "x": 40,
+       "y": 128,
+       "width": 631,
+       "height": 151
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "先看见",
+      "text": "7,834 个真实产品的截图，放在本地磁盘上，agent 通过 MCP 来查。",
       "box": {
-       "x": 80,
-       "y": 212,
-       "width": 556,
-       "height": 129
+       "x": 40,
+       "y": 311,
+       "width": 422,
+       "height": 56
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "真的",
+      "text": "agent 发出的查询",
       "box": {
-       "x": 234,
-       "y": 210,
-       "width": 103,
-       "height": 67
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "再动手。",
-      "box": {
-       "x": 80,
-       "y": 212,
-       "width": 556,
-       "height": 129
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "一个 agent 被要求\"把这个界面做得像个真产品\"时，通常是自己发明一套设计语汇，而不是去看一套。",
-      "box": {
-       "x": 80,
-       "y": 363,
-       "width": 525,
-       "height": 162
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "uiycs",
-      "box": {
-       "x": 346,
-       "y": 401,
-       "width": 43,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "给它 685 个真实产品的截屏、真实的排版比例与配色，217 个带许可文件的字体族， 6,307 个图标名和 750 段动效——全部从本地磁盘，经一个 MCP server 提供。",
-      "box": {
-       "x": 80,
-       "y": 363,
-       "width": 525,
-       "height": 162
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "开始使用",
-      "box": {
-       "x": 80,
-       "y": 559,
-       "width": 131,
-       "height": 46
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "查看源码",
-      "box": {
-       "x": 223,
-       "y": 559,
-       "width": 131,
-       "height": 46
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "685 个采集参考里的三个 — 真实产品，不是模板",
-      "box": {
-       "x": 686,
-       "y": 625,
-       "width": 514,
+       "x": 990,
+       "y": 301,
+       "width": 250,
        "height": 20
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "685",
+      "text": "billing settings",
       "box": {
-       "x": 101,
-       "y": 742,
-       "width": 239,
-       "height": 36
+       "x": 990,
+       "y": 330,
+       "width": 246,
+       "height": 33
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "参考包",
+      "text": "查看安装",
       "box": {
-       "x": 101,
-       "y": 788,
-       "width": 239,
-       "height": 21
+       "x": 40,
+       "y": 399,
+       "width": 98,
+       "height": 44
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "217",
+      "text": "GitHub 仓库",
       "box": {
-       "x": 381,
-       "y": 742,
-       "width": 239,
-       "height": 36
+       "x": 154,
+       "y": 399,
+       "width": 119,
+       "height": 44
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "字体族",
+      "text": "查询时不联网",
       "box": {
-       "x": 381,
-       "y": 788,
-       "width": 239,
-       "height": 21
+       "x": 289,
+       "y": 410,
+       "width": 84,
+       "height": 22
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "6,307",
+      "text": "Northwind Studio",
       "box": {
-       "x": 660,
-       "y": 742,
-       "width": 239,
-       "height": 36
+       "x": 110,
+       "y": 512,
+       "width": 102,
+       "height": 16
       },
-      "confidence": 1.0,
-      "source": "dom"
+      "confidence": 0.895,
+      "source": "ocr"
      },
      {
-      "text": "图标名",
+      "text": "Q Search contacts, deals, calls-",
       "box": {
-       "x": 660,
-       "y": 788,
-       "width": 239,
-       "height": 21
+       "x": 242,
+       "y": 512,
+       "width": 149,
+       "height": 17
       },
-      "confidence": 1.0,
-      "source": "dom"
+      "confidence": 0.89,
+      "source": "ocr"
      },
      {
-      "text": "750",
+      "text": "NS",
       "box": {
-       "x": 940,
-       "y": 742,
-       "width": 239,
-       "height": 36
+       "x": 93,
+       "y": 514,
+       "width": 14,
+       "height": 12
       },
-      "confidence": 1.0,
-      "source": "dom"
+      "confidence": 0.651,
+      "source": "ocr"
      },
      {
-      "text": "动效",
+      "text": "Ask Al",
       "box": {
-       "x": 940,
-       "y": 788,
-       "width": 239,
-       "height": 21
+       "x": 1133,
+       "y": 512,
+       "width": 57,
+       "height": 17
       },
-      "confidence": 1.0,
-      "source": "dom"
+      "confidence": 0.72,
+      "source": "ocr"
+     },
+     {
+      "text": "+ Create",
+      "box": {
+       "x": 1212,
+       "y": 514,
+       "width": 54,
+       "height": 14
+      },
+      "confidence": 0.828,
+      "source": "ocr"
+     },
+     {
+      "text": "Settings",
+      "box": {
+       "x": 226,
+       "y": 563,
+       "width": 100,
+       "height": 28
+      },
+      "confidence": 0.867,
+      "source": "ocr"
+     },
+     {
+      "text": "Manage your profile and the Northwind Studio workspace.",
+      "box": {
+       "x": 225,
+       "y": 594,
+       "width": 275,
+       "height": 16
+      },
+      "confidence": 0.905,
+      "source": "ocr"
+     },
+     {
+      "text": "ACCOUNT",
+      "box": {
+       "x": 233,
+       "y": 625,
+       "width": 45,
+       "height": 14
+      },
+      "confidence": 0.786,
+      "source": "ocr"
+     },
+     {
+      "text": "Billing",
+      "box": {
+       "x": 406,
+       "y": 625,
+       "width": 43,
+       "height": 20
+      },
+      "confidence": 0.748,
+      "source": "ocr"
+     },
+     {
+      "text": "0Profile",
+      "box": {
+       "x": 233,
+       "y": 643,
+       "width": 53,
+       "height": 17
+      },
+      "confidence": 0.757,
+      "source": "ocr"
+     },
+     {
+      "text": "Plan, usage, payment method and invoices.",
+      "box": {
+       "x": 407,
+       "y": 646,
+       "width": 192,
+       "height": 16
+      },
+      "confidence": 0.933,
+      "source": "ocr"
+     },
+     {
+      "text": "Notifications",
+      "box": {
+       "x": 234,
+       "y": 670,
+       "width": 78,
+       "height": 14
+      },
+      "confidence": 0.84,
+      "source": "ocr"
+     },
+     {
+      "text": "Current plan",
+      "box": {
+       "x": 424,
+       "y": 683,
+       "width": 68,
+       "height": 14
+      },
+      "confidence": 0.837,
+      "source": "ocr"
+     },
+     {
+      "text": "Active",
+      "box": {
+       "x": 665,
+       "y": 683,
+       "width": 41,
+       "height": 14
+      },
+      "confidence": 0.749,
+      "source": "ocr"
+     },
+     {
+      "text": "Usage this period",
+      "box": {
+       "x": 754,
+       "y": 684,
+       "width": 99,
+       "height": 15
+      },
+      "confidence": 0.927,
+      "source": "ocr"
+     },
+     {
+      "text": "Token usage",
+      "box": {
+       "x": 1129,
+       "y": 686,
+       "width": 64,
+       "height": 16
+      },
+      "confidence": 0.884,
+      "source": "ocr"
+     },
+     {
+      "text": "WORKSPACE",
+      "box": {
+       "x": 233,
+       "y": 702,
+       "width": 57,
+       "height": 14
+      },
+      "confidence": 0.856,
+      "source": "ocr"
+     },
+     {
+      "text": "Resets on Jan 2",
+      "box": {
+       "x": 754,
+       "y": 700,
+       "width": 75,
+       "height": 14
+      },
+      "confidence": 0.902,
+      "source": "ocr"
+     },
+     {
+      "text": "workspace",
+      "box": {
+       "x": 231,
+       "y": 720,
+       "width": 74,
+       "height": 19
+      },
+      "confidence": 0.856,
+      "source": "ocr"
+     },
+     {
+      "text": "Growth - billed monthly",
+      "box": {
+       "x": 423,
+       "y": 723,
+       "width": 111,
+       "height": 16
+      },
+      "confidence": 0.877,
+      "source": "ocr"
+     },
+     {
+      "text": "$49/ seat / month",
+      "box": {
+       "x": 421,
+       "y": 736,
+       "width": 114,
+       "height": 29
+      },
+      "confidence": 0.876,
+      "source": "ocr"
+     },
+     {
+      "text": "Al receptionist minutes",
+      "box": {
+       "x": 753,
+       "y": 738,
+       "width": 107,
+       "height": 16
+      },
+      "confidence": 0.872,
+      "source": "ocr"
+     },
+     {
+      "text": ",Team & roles",
+      "box": {
+       "x": 234,
+       "y": 747,
+       "width": 75,
+       "height": 14
+      },
+      "confidence": 0.851,
+      "source": "ocr"
+     },
+     {
+      "text": "318 /500 min",
+      "box": {
+       "x": 1141,
+       "y": 739,
+       "width": 66,
+       "height": 14
+      },
+      "confidence": 0.849,
+      "source": "ocr"
+     },
+     {
+      "text": "学 Integrations",
+      "box": {
+       "x": 233,
+       "y": 769,
+       "width": 76,
+       "height": 20
+      },
+      "confidence": 0.843,
+      "source": "ocr"
+     },
+     {
+      "text": "Seats",
+      "box": {
+       "x": 423,
+       "y": 772,
+       "width": 29,
+       "height": 15
+      },
+      "confidence": 0.779,
+      "source": "ocr"
+     },
+     {
+      "text": "6 of 6 used",
+      "box": {
+       "x": 656,
+       "y": 772,
+       "width": 54,
+       "height": 14
+      },
+      "confidence": 0.828,
+      "source": "ocr"
+     },
+     {
+      "text": "Al actions",
+      "box": {
+       "x": 754,
+       "y": 774,
+       "width": 48,
+       "height": 14
+      },
+      "confidence": 0.859,
+      "source": "ocr"
+     },
+     {
+      "text": "2,140 /3,000 actions",
+      "box": {
+       "x": 1109,
+       "y": 774,
+       "width": 99,
+       "height": 15
+      },
+      "confidence": 0.918,
+      "source": "ocr"
      }
     ],
     "imageUrl": "media/uiycs-site/section-01.webp",
@@ -417,414 +626,535 @@
    },
    {
     "id": "section-02",
-    "title": "从公开源头构建，",
-    "text": "参考包 字体族 图标名 动效 服务端 三个工具，一棵目录树。 每个结果都是磁盘上的绝对路径，附带它自己的许可。 find_ui_references 在包元数据和每屏 OCR 文本上做加权检索。返回布局、token 和状态。 配色 · 排版 · 几何 每屏 OCR 与交互模式 平台 web ios find_ui_materials 四个 kind，每一个都是真检索——不是元数据占位。 font 217 个字体族 + 许可 icon 四套，2.7 万 SVG animated_icon 750 段 Lottie get_pack_detail 一个包，完整记录：每一屏和它的 OCR 文本，每一个采集视图和动效。 id · slug · 精确名称 poster · 整页 · 动效 亚毫秒级查询 数据 从公开源头构建， 逐个文件核验。 8.4 GB 数据不进仓库。每一层都由脚本重建，并校验悬空路径。",
+    "title": "凭记忆做出来的界面，错在三处。",
+    "text": "库返回的第一条结果 Faivra · 工作区账单设置 凭记忆做出来的界面，错在三处。 右边是库里一个真实的结算流程，三条都是和它比出来的。 01 布局是凭空排的",
     "lines": [
      {
-      "text": "参考包",
+      "text": "库返回的第一条结果",
       "box": {
-       "x": 101,
-       "y": 788,
-       "width": 239,
-       "height": 21
+       "x": 40,
+       "y": 1227,
+       "width": 117,
+       "height": 20
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "字体族",
+      "text": "Faivra · 工作区账单设置",
       "box": {
-       "x": 381,
-       "y": 788,
-       "width": 239,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "图标名",
-      "box": {
-       "x": 660,
-       "y": 788,
-       "width": 239,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "动效",
-      "box": {
-       "x": 940,
-       "y": 788,
-       "width": 239,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "服务端",
-      "box": {
-       "x": 80,
-       "y": 932,
-       "width": 383,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "三个工具，一棵目录树。",
-      "box": {
-       "x": 80,
-       "y": 966,
-       "width": 383,
-       "height": 46
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "每个结果都是磁盘上的绝对路径，附带它自己的许可。",
-      "box": {
-       "x": 864,
-       "y": 930,
-       "width": 336,
-       "height": 25
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "find_ui_references",
-      "box": {
-       "x": 105,
-       "y": 1129,
-       "width": 313,
-       "height": 24
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "在包元数据和每屏 OCR 文本上做加权检索。返回布局、token 和状态。",
-      "box": {
-       "x": 105,
-       "y": 1163,
-       "width": 313,
-       "height": 50
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "配色 · 排版 · 几何",
-      "box": {
-       "x": 105,
-       "y": 1229,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "每屏 OCR 与交互模式",
-      "box": {
-       "x": 105,
-       "y": 1257,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "平台",
-      "box": {
-       "x": 105,
-       "y": 1285,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "web",
-      "box": {
-       "x": 162,
-       "y": 1285,
-       "width": 32,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "ios",
-      "box": {
-       "x": 203,
-       "y": 1285,
-       "width": 32,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "find_ui_materials",
-      "box": {
-       "x": 484,
-       "y": 1129,
-       "width": 313,
-       "height": 24
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "四个 kind，每一个都是真检索——不是元数据占位。",
-      "box": {
-       "x": 484,
-       "y": 1163,
-       "width": 313,
-       "height": 50
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "font",
-      "box": {
-       "x": 506,
+       "x": 1092,
        "y": 1228,
-       "width": 38,
+       "width": 148,
+       "height": 19
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "凭记忆做出来的界面，错在三处。",
+      "box": {
+       "x": 40,
+       "y": 1359,
+       "width": 473,
+       "height": 108
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "右边是库里一个真实的结算流程，三条都是和它比出来的。",
+      "box": {
+       "x": 40,
+       "y": 1491,
+       "width": 473,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "01",
+      "box": {
+       "x": 40,
+       "y": 1597,
+       "width": 28,
+       "height": 20
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "布局是凭空排的",
+      "box": {
+       "x": 92,
+       "y": 1586,
+       "width": 421,
+       "height": 31
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "为什么",
+      "box": {
+       "x": 495,
+       "y": 820,
+       "width": 47,
        "height": 21
       },
-      "confidence": 1.0,
-      "source": "dom"
+      "confidence": 0.749,
+      "source": "ocr"
      },
      {
-      "text": "217 个字体族 + 许可",
+      "text": "规模",
       "box": {
-       "x": 484,
-       "y": 1228,
-       "width": 313,
-       "height": 21
+       "x": 568,
+       "y": 820,
+       "width": 36,
+       "height": 22
       },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "icon",
-      "box": {
-       "x": 506,
-       "y": 1257,
-       "width": 38,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "四套，2.7 万 SVG",
-      "box": {
-       "x": 484,
-       "y": 1257,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "animated_icon",
-      "box": {
-       "x": 506,
-       "y": 1285,
-       "width": 98,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "750 段 Lottie",
-      "box": {
-       "x": 484,
-       "y": 1285,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "get_pack_detail",
-      "box": {
-       "x": 862,
-       "y": 1129,
-       "width": 313,
-       "height": 24
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "一个包，完整记录：每一屏和它的 OCR 文本，每一个采集视图和动效。",
-      "box": {
-       "x": 862,
-       "y": 1163,
-       "width": 313,
-       "height": 50
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "id · slug · 精确名称",
-      "box": {
-       "x": 862,
-       "y": 1230,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "poster · 整页 · 动效",
-      "box": {
-       "x": 862,
-       "y": 1257,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "亚毫秒级查询",
-      "box": {
-       "x": 862,
-       "y": 1285,
-       "width": 313,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "数据",
-      "box": {
-       "x": 80,
-       "y": 1425,
-       "width": 279,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "从公开源头构建，",
-      "box": {
-       "x": 80,
-       "y": 1458,
-       "width": 279,
-       "height": 92
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "逐个文件核验。",
-      "box": {
-       "x": 80,
-       "y": 1458,
-       "width": 279,
-       "height": 92
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "8.4 GB 数据不进仓库。每一层都由脚本重建，并校验悬空路径。",
-      "box": {
-       "x": 864,
-       "y": 1423,
-       "width": 336,
-       "height": 50
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "uiycs",
-      "box": {
-       "x": 102,
-       "y": 822,
-       "width": 52,
-       "height": 21
-      },
-      "confidence": 0.823,
+      "confidence": 0.665,
       "source": "ocr"
      },
      {
       "text": "工具",
       "box": {
-       "x": 536,
-       "y": 822,
-       "width": 35,
-       "height": 19
+       "x": 628,
+       "y": 820,
+       "width": 36,
+       "height": 22
       },
-      "confidence": 0.588,
+      "confidence": 0.665,
       "source": "ocr"
      },
      {
-      "text": "数据",
+      "text": "采集",
       "box": {
-       "x": 591,
-       "y": 822,
+       "x": 688,
+       "y": 820,
        "width": 35,
-       "height": 19
+       "height": 22
       },
-      "confidence": 0.66,
+      "confidence": 0.665,
       "source": "ocr"
      },
      {
       "text": "安装",
       "box": {
-       "x": 647,
-       "y": 822,
-       "width": 34,
-       "height": 19
+       "x": 748,
+       "y": 820,
+       "width": 35,
+       "height": 22
       },
       "confidence": 0.666,
       "source": "ocr"
      },
      {
-      "text": "仓库",
+      "text": "uiycs",
       "box": {
-       "x": 703,
+       "x": 59,
        "y": 822,
-       "width": 33,
-       "height": 19
+       "width": 64,
+       "height": 24
       },
-      "confidence": 0.508,
+      "confidence": 0.779,
       "source": "ocr"
      },
      {
-      "text": "Q Star",
+      "text": "查看安装",
       "box": {
-       "x": 1134,
-       "y": 822,
-       "width": 54,
+       "x": 1169,
+       "y": 821,
+       "width": 62,
        "height": 21
       },
-      "confidence": 0.622,
+      "confidence": 0.799,
+      "source": "ocr"
+     },
+     {
+      "text": "Import & export",
+      "box": {
+       "x": 234,
+       "y": 873,
+       "width": 89,
+       "height": 14
+      },
+      "confidence": 0.838,
+      "source": "ocr"
+     },
+     {
+      "text": "Compareplans",
+      "box": {
+       "x": 424,
+       "y": 883,
+       "width": 83,
+       "height": 14
+      },
+      "confidence": 0.85,
+      "source": "ocr"
+     },
+     {
+      "text": "Activity history",
+      "box": {
+       "x": 233,
+       "y": 895,
+       "width": 90,
+       "height": 18
+      },
+      "confidence": 0.852,
+      "source": "ocr"
+     },
+     {
+      "text": "Prices per seat, illed monthly, Save 15% with annual billing.",
+      "box": {
+       "x": 421,
+       "y": 897,
+       "width": 266,
+       "height": 18
+      },
+      "confidence": 0.885,
+      "source": "ocr"
+     },
+     {
+      "text": "DEVELOPER",
+      "box": {
+       "x": 233,
+       "y": 929,
+       "width": 53,
+       "height": 14
+      },
+      "confidence": 0.899,
+      "source": "ocr"
+     },
+     {
+      "text": "Ulstates",
+      "box": {
+       "x": 233,
+       "y": 947,
+       "width": 63,
+       "height": 17
+      },
+      "confidence": 0.721,
+      "source": "ocr"
+     },
+     {
+      "text": "Starter",
+      "box": {
+       "x": 435,
+       "y": 951,
+       "width": 38,
+       "height": 14
+      },
+      "confidence": 0.818,
+      "source": "ocr"
+     },
+     {
+      "text": "Current plan",
+      "box": {
+       "x": 868,
+       "y": 951,
+       "width": 59,
+       "height": 14
+      },
+      "confidence": 0.919,
+      "source": "ocr"
+     },
+     {
+      "text": "Growth",
+      "box": {
+       "x": 699,
+       "y": 952,
+       "width": 39,
+       "height": 14
+      },
+      "confidence": 0.857,
+      "source": "ocr"
+     },
+     {
+      "text": "Scale",
+      "box": {
+       "x": 963,
+       "y": 951,
+       "width": 31,
+       "height": 14
+      },
+      "confidence": 0.83,
+      "source": "ocr"
+     },
+     {
+      "text": "For solo consultants",
+      "box": {
+       "x": 434,
+       "y": 965,
+       "width": 87,
+       "height": 13
+      },
+      "confidence": 0.923,
+      "source": "ocr"
+     },
+     {
+      "text": "For growing agencies",
+      "box": {
+       "x": 697,
+       "y": 965,
+       "width": 94,
+       "height": 14
+      },
+      "confidence": 0.917,
+      "source": "ocr"
+     },
+     {
+      "text": "Demo journey",
+      "box": {
+       "x": 232,
+       "y": 971,
+       "width": 86,
+       "height": 19
+      },
+      "confidence": 0.829,
+      "source": "ocr"
+     },
+     {
+      "text": "For multi-team service firms",
+      "box": {
+       "x": 962,
+       "y": 964,
+       "width": 122,
+       "height": 13
+      },
+      "confidence": 0.928,
+      "source": "ocr"
+     },
+     {
+      "text": "$19/ seat / mo",
+      "box": {
+       "x": 433,
+       "y": 984,
+       "width": 83,
+       "height": 23
+      },
+      "confidence": 0.847,
+      "source": "ocr"
+     },
+     {
+      "text": "$49/ seat / mo",
+      "box": {
+       "x": 697,
+       "y": 985,
+       "width": 82,
+       "height": 23
+      },
+      "confidence": 0.885,
+      "source": "ocr"
+     },
+     {
+      "text": "$89/ seat / mo",
+      "box": {
+       "x": 961,
+       "y": 984,
+       "width": 83,
+       "height": 23
+      },
+      "confidence": 0.774,
+      "source": "ocr"
+     },
+     {
+      "text": "Contacts, deals & inbox",
+      "box": {
+       "x": 450,
+       "y": 1015,
+       "width": 107,
+       "height": 13
+      },
+      "confidence": 0.894,
+      "source": "ocr"
+     },
+     {
+      "text": "V Everything in Starter",
+      "box": {
+       "x": 699,
+       "y": 1015,
+       "width": 110,
+       "height": 16
+      },
+      "confidence": 0.916,
+      "source": "ocr"
+     },
+     {
+      "text": "V Everything in Growth",
+      "box": {
+       "x": 964,
+       "y": 1015,
+       "width": 111,
+       "height": 13
+      },
+      "confidence": 0.922,
+      "source": "ocr"
+     },
+     {
+      "text": "V 1shared inbox",
+      "box": {
+       "x": 436,
+       "y": 1033,
+       "width": 81,
+       "height": 14
+      },
+      "confidence": 0.88,
+      "source": "ocr"
+     },
+     {
+      "text": "V Al receptionist (500 min)",
+      "box": {
+       "x": 699,
+       "y": 1034,
+       "width": 129,
+       "height": 16
+      },
+      "confidence": 0.924,
+      "source": "ocr"
+     },
+     {
+      "text": "V Al receptionist (2,000 min)",
+      "box": {
+       "x": 963,
+       "y": 1032,
+       "width": 138,
+       "height": 16
+      },
+      "confidence": 0.917,
+      "source": "ocr"
+     },
+     {
+      "text": "V 100 Al actions / seat",
+      "box": {
+       "x": 435,
+       "y": 1050,
+       "width": 111,
+       "height": 16
+      },
+      "confidence": 0.937,
+      "source": "ocr"
+     },
+     {
+      "text": "V Client onboarding & portal",
+      "box": {
+       "x": 698,
+       "y": 1050,
+       "width": 134,
+       "height": 17
+      },
+      "confidence": 0.909,
+      "source": "ocr"
+     },
+     {
+      "text": "V SsO &audit exports",
+      "box": {
+       "x": 963,
+       "y": 1050,
+       "width": 107,
+       "height": 16
+      },
+      "confidence": 0.836,
+      "source": "ocr"
+     },
+     {
+      "text": "V Email support",
+      "box": {
+       "x": 436,
+       "y": 1070,
+       "width": 81,
+       "height": 14
+      },
+      "confidence": 0.858,
+      "source": "ocr"
+     },
+     {
+      "text": "V Automations & reports",
+      "box": {
+       "x": 699,
+       "y": 1070,
+       "width": 118,
+       "height": 16
+      },
+      "confidence": 0.905,
+      "source": "ocr"
+     },
+     {
+      "text": "V Priority support & SLA",
+      "box": {
+       "x": 963,
+       "y": 1069,
+       "width": 118,
+       "height": 16
+      },
+      "confidence": 0.918,
+      "source": "ocr"
+     },
+     {
+      "text": "Downgrade",
+      "box": {
+       "x": 523,
+       "y": 1101,
+       "width": 57,
+       "height": 14
+      },
+      "confidence": 0.869,
+      "source": "ocr"
+     },
+     {
+      "text": "Your plan",
+      "box": {
+       "x": 792,
+       "y": 1101,
+       "width": 46,
+       "height": 14
+      },
+      "confidence": 0.894,
+      "source": "ocr"
+     },
+     {
+      "text": "Payment method",
+      "box": {
+       "x": 424,
+       "y": 1176,
+       "width": 93,
+       "height": 14
+      },
+      "confidence": 0.826,
+      "source": "ocr"
+     },
+     {
+      "text": "Invoices",
+      "box": {
+       "x": 754,
+       "y": 1176,
+       "width": 48,
+       "height": 14
+      },
+      "confidence": 0.87,
+      "source": "ocr"
+     },
+     {
+      "text": "TrytheWooCommercemulti-stepcheckout",
+      "box": {
+       "x": 727,
+       "y": 1469,
+       "width": 365,
+       "height": 20
+      },
+      "confidence": 0.916,
+      "source": "ocr"
+     },
+     {
+      "text": "Settings",
+      "box": {
+       "x": 1005,
+       "y": 1541,
+       "width": 28,
+       "height": 11
+      },
+      "confidence": 0.882,
       "source": "ocr"
      }
     ],
@@ -835,720 +1165,258 @@
    },
    {
     "id": "section-03",
-    "title": ": {",
-    "text": "界面采集 4,223 屏 685 个产品 · web + iOS · token、组件、OCR。 7.8 GB 网页字体 114 个字体族 Google Fonts CSS2 API · woff2 分片 · OFL 免费商用 100 个字体族 Fontshare CSS API · 300–800 + 斜体 · ITF FFL 中文字体 3 个字体族 思源黑/宋可变字体 + 霞鹜文楷 · OFL 图标 27,278 SVG lucide · heroicons · Material Symbols · ISC/MIT/Apache 动效 750 段 Lottie 免费层 + 社区仓库 · .lottie .json 运行时 0 个依赖 只用 Python 标准库 · 查询时离线 完整性 0 悬空 覆盖 31,017 条清单引用 安装 两个文件，一个环境变量。 不用 pip install。不用 API key。server 只读本地文件，经 stdio 应答。 克隆并构建 采集器按层从各自的公开源拉取，索引构建器随后遍历文件系统。 python tools/collect_icons.py → 五分钟内拿到 27,278 个 SVG。 指向数据 只有一个变量： UIYCS_HOME 。默认取仓库根，从 tools/ 里运行时自动上溯一级。 注册 server 任何支持 stdio MCP 的客户端都能接。Claude Code、Cursor、Codex、ZCode、DSH——同样三行配置。 .mcp.json config.toml 验证 复制 \"mcpServers\" : { \"uiycs\" : { \"command\" \"python\" \"args\" : [ \"/path/to/uiycs/mcp_server.py\" ], \"env\" : { \"UIYCS_HOME\" \"/path/to/uiycs\" } } } }",
+    "title": "7,834",
+    "text": "01 布局是凭空排的 没见过真实产品，只能按想象排一个看起来合理的页面。 02 字体悄悄被换掉了 03 图标描边画粗了 库里：一个真实的四步结算流程 7,834 个参考包 44,333 张截图。其中 6,056 张带逐屏文字，共约 180 万字，所以按界面上的句子也能搜到。 网页 6,889 iPhone 应用 530 安卓应用 414 带录屏的包 6,968 字体族 217 图标名 6,499",
     "lines": [
      {
-      "text": "界面采集",
+      "text": "01",
       "box": {
-       "x": 101,
-       "y": 1608,
-       "width": 239,
+       "x": 40,
+       "y": 1597,
+       "width": 28,
        "height": 20
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "4,223 屏",
+      "text": "布局是凭空排的",
       "box": {
-       "x": 101,
-       "y": 1637,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "685 个产品 · web + iOS · token、组件、OCR。",
-      "box": {
-       "x": 101,
-       "y": 1671,
-       "width": 239,
-       "height": 40
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "7.8 GB",
-      "box": {
-       "x": 141,
-       "y": 1693,
-       "width": 48,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "网页字体",
-      "box": {
-       "x": 381,
-       "y": 1608,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "114 个字体族",
-      "box": {
-       "x": 381,
-       "y": 1637,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "Google Fonts CSS2 API · woff2 分片 ·",
-      "box": {
-       "x": 381,
-       "y": 1671,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "OFL",
-      "box": {
-       "x": 587,
-       "y": 1673,
-       "width": 29,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "免费商用",
-      "box": {
-       "x": 660,
-       "y": 1608,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "100 个字体族",
-      "box": {
-       "x": 660,
-       "y": 1637,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "Fontshare CSS API · 300–800 + 斜体 ·",
-      "box": {
-       "x": 660,
-       "y": 1671,
-       "width": 239,
-       "height": 40
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "ITF FFL",
-      "box": {
-       "x": 660,
-       "y": 1673,
-       "width": 236,
-       "height": 36
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "中文字体",
-      "box": {
-       "x": 940,
-       "y": 1608,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "3 个字体族",
-      "box": {
-       "x": 940,
-       "y": 1637,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "思源黑/宋可变字体 + 霞鹜文楷 ·",
-      "box": {
-       "x": 940,
-       "y": 1671,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "OFL",
-      "box": {
-       "x": 1114,
-       "y": 1673,
-       "width": 29,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "图标",
-      "box": {
-       "x": 101,
-       "y": 1756,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "27,278 SVG",
-      "box": {
-       "x": 101,
-       "y": 1786,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "lucide · heroicons · Material Symbols ·",
-      "box": {
-       "x": 101,
-       "y": 1820,
-       "width": 239,
-       "height": 40
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "ISC/MIT/Apache",
-      "box": {
-       "x": 101,
-       "y": 1842,
-       "width": 99,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "动效",
-      "box": {
-       "x": 381,
-       "y": 1756,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "750 段 Lottie",
-      "box": {
-       "x": 381,
-       "y": 1786,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "免费层 + 社区仓库 ·",
-      "box": {
-       "x": 381,
-       "y": 1820,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": ".lottie",
-      "box": {
-       "x": 486,
-       "y": 1822,
-       "width": 54,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": ".json",
-      "box": {
-       "x": 552,
-       "y": 1822,
-       "width": 42,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "运行时",
-      "box": {
-       "x": 660,
-       "y": 1756,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "0 个依赖",
-      "box": {
-       "x": 660,
-       "y": 1786,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "只用 Python 标准库 · 查询时离线",
-      "box": {
-       "x": 660,
-       "y": 1820,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "完整性",
-      "box": {
-       "x": 940,
-       "y": 1756,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "0 悬空",
-      "box": {
-       "x": 940,
-       "y": 1786,
-       "width": 239,
-       "height": 27
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "覆盖 31,017 条清单引用",
-      "box": {
-       "x": 940,
-       "y": 1820,
-       "width": 239,
-       "height": 20
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "安装",
-      "box": {
-       "x": 80,
-       "y": 1977,
-       "width": 418,
-       "height": 21
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "两个文件，一个环境变量。",
-      "box": {
-       "x": 80,
-       "y": 2010,
-       "width": 418,
-       "height": 46
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "不用 pip install。不用 API key。server 只读本地文件，经 stdio 应答。",
-      "box": {
-       "x": 864,
-       "y": 1975,
-       "width": 336,
-       "height": 50
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "克隆并构建",
-      "box": {
-       "x": 137,
-       "y": 2091,
-       "width": 443,
-       "height": 26
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "采集器按层从各自的公开源拉取，索引构建器随后遍历文件系统。",
-      "box": {
-       "x": 137,
-       "y": 2123,
-       "width": 443,
-       "height": 24
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "python tools/collect_icons.py",
-      "box": {
-       "x": 137,
-       "y": 2160,
-       "width": 211,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "→ 五分钟内拿到 27,278 个 SVG。",
-      "box": {
-       "x": 137,
-       "y": 2155,
-       "width": 443,
-       "height": 24
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "指向数据",
-      "box": {
-       "x": 137,
-       "y": 2206,
-       "width": 443,
-       "height": 26
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "只有一个变量：",
-      "box": {
-       "x": 137,
-       "y": 2238,
-       "width": 443,
-       "height": 49
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "UIYCS_HOME",
-      "box": {
-       "x": 232,
-       "y": 2243,
-       "width": 81,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "。默认取仓库根，从",
-      "box": {
-       "x": 137,
-       "y": 2238,
-       "width": 443,
-       "height": 49
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "tools/",
-      "box": {
-       "x": 436,
-       "y": 2243,
-       "width": 53,
-       "height": 16
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "里运行时自动上溯一级。",
-      "box": {
-       "x": 137,
-       "y": 2238,
-       "width": 443,
-       "height": 49
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "注册 server",
-      "box": {
-       "x": 137,
-       "y": 2313,
-       "width": 443,
-       "height": 26
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "任何支持 stdio MCP 的客户端都能接。Claude Code、Cursor、Codex、ZCode、DSH——同样三行配置。",
-      "box": {
-       "x": 137,
-       "y": 2346,
-       "width": 443,
-       "height": 49
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": ".mcp.json",
-      "box": {
-       "x": 639,
-       "y": 2103,
-       "width": 82,
+       "x": 92,
+       "y": 1586,
+       "width": 421,
        "height": 31
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "config.toml",
+      "text": "没见过真实产品，只能按想象排一个看起来合理的页面。",
       "box": {
-       "x": 729,
-       "y": 2103,
-       "width": 96,
-       "height": 31
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "验证",
-      "box": {
-       "x": 833,
-       "y": 2103,
-       "width": 46,
-       "height": 31
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "复制",
-      "box": {
-       "x": 1145,
-       "y": 2106,
-       "width": 40,
+       "x": 92,
+       "y": 1619,
+       "width": 421,
        "height": 25
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"mcpServers\"",
+      "text": "02",
       "box": {
-       "x": 656,
-       "y": 2192,
-       "width": 75,
-       "height": 14
+       "x": 40,
+       "y": 1703,
+       "width": 28,
+       "height": 20
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": ": {",
+      "text": "字体悄悄被换掉了",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 92,
+       "y": 1692,
+       "width": 421,
+       "height": 31
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"uiycs\"",
+      "text": "03",
       "box": {
-       "x": 669,
-       "y": 2215,
-       "width": 44,
-       "height": 14
+       "x": 40,
+       "y": 1784,
+       "width": 28,
+       "height": 20
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": ": {",
+      "text": "图标描边画粗了",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 92,
+       "y": 1773,
+       "width": 421,
+       "height": 31
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"command\"",
+      "text": "库里：一个真实的四步结算流程",
       "box": {
-       "x": 681,
+       "x": 593,
+       "y": 1734,
+       "width": 200,
+       "height": 30
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "7,834",
+      "box": {
+       "x": 40,
+       "y": 2021,
+       "width": 663,
+       "height": 169
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "个参考包",
+      "box": {
+       "x": 40,
+       "y": 2143,
+       "width": 663,
+       "height": 47
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "44,333 张截图。其中 6,056 张带逐屏文字，共约 180 万字，所以按界面上的句子也能搜到。",
+      "box": {
+       "x": 40,
        "y": 2238,
-       "width": 57,
-       "height": 14
+       "width": 359,
+       "height": 84
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"python\"",
+      "text": "网页",
       "box": {
-       "x": 750,
-       "y": 2238,
-       "width": 50,
-       "height": 14
+       "x": 767,
+       "y": 2044,
+       "width": 32,
+       "height": 25
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"args\"",
+      "text": "6,889",
       "box": {
-       "x": 681,
-       "y": 2261,
-       "width": 38,
-       "height": 14
+       "x": 1177,
+       "y": 2038,
+       "width": 63,
+       "height": 28
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": ": [",
+      "text": "iPhone 应用",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 767,
+       "y": 2108,
+       "width": 86,
+       "height": 25
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"/path/to/uiycs/mcp_server.py\"",
+      "text": "530",
       "box": {
-       "x": 738,
-       "y": 2261,
-       "width": 189,
-       "height": 14
+       "x": 1197,
+       "y": 2102,
+       "width": 43,
+       "height": 28
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "],",
+      "text": "安卓应用",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 767,
+       "y": 2171,
+       "width": 64,
+       "height": 25
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"env\"",
+      "text": "414",
       "box": {
-       "x": 681,
-       "y": 2285,
-       "width": 31,
-       "height": 14
+       "x": 1197,
+       "y": 2165,
+       "width": 43,
+       "height": 28
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": ": {",
+      "text": "带录屏的包",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 767,
+       "y": 2235,
+       "width": 80,
+       "height": 25
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"UIYCS_HOME\"",
+      "text": "6,968",
       "box": {
-       "x": 738,
-       "y": 2285,
-       "width": 75,
-       "height": 14
+       "x": 1177,
+       "y": 2229,
+       "width": 63,
+       "height": 28
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"/path/to/uiycs\"",
+      "text": "字体族",
       "box": {
-       "x": 826,
-       "y": 2285,
-       "width": 101,
-       "height": 14
+       "x": 767,
+       "y": 2299,
+       "width": 48,
+       "height": 25
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "} } } }",
+      "text": "217",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 1197,
+       "y": 2293,
+       "width": 43,
+       "height": 28
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "图标名",
+      "box": {
+       "x": 767,
+       "y": 2363,
+       "width": 48,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "6,499",
+      "box": {
+       "x": 1177,
+       "y": 2357,
+       "width": 63,
+       "height": 28
       },
       "confidence": 1.0,
       "source": "dom"
@@ -1561,236 +1429,885 @@
    },
    {
     "id": "section-04",
-    "title": ": {",
-    "text": "安装 两个文件，一个环境变量。 不用 pip install。不用 API key。server 只读本地文件，经 stdio 应答。 克隆并构建 采集器按层从各自的公开源拉取，索引构建器随后遍历文件系统。 python tools/collect_icons.py → 五分钟内拿到 27,278 个 SVG。 指向数据 只有一个变量： UIYCS_HOME 。默认取仓库根，从 tools/ 里运行时自动上溯一级。 注册 server 任何支持 stdio MCP 的客户端都能接。Claude Code、Cursor、Codex、ZCode、DSH——同样三行配置。 装上 skill cp -r skill/uiycs-ui ~/.agents/skills/ skill 是一套工作流，不是依赖。没有 server 它会优雅降级。 .mcp.json config.toml 验证 复制 \"mcpServers\" : { \"uiycs\" : { \"command\" \"python\" \"args\" : [ \"/path/to/uiycs/mcp_server.py\" ], \"env\" : { \"UIYCS_HOME\" \"/path/to/uiycs\" } } } } uiycs — MIT。随附的字体、图标与动效保留各自的许可。 本页面由 uiycs-ui skill 一次生成 · 第一版 33 KB / ≈30 秒 仓库 数据源 MCP 参考",
+    "title": "同一个库，手机和网页都有。",
+    "text": "图标名 SVG 文件 27,519 Lottie 动效 750 同一个库，手机和网页都有。 每张图都是真实查询此刻返回的第一条结果。 checkout steps LWN Checkout Steps web",
     "lines": [
+     {
+      "text": "图标名",
+      "box": {
+       "x": 767,
+       "y": 2363,
+       "width": 48,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "SVG 文件",
+      "box": {
+       "x": 767,
+       "y": 2427,
+       "width": 66,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "27,519",
+      "box": {
+       "x": 1162,
+       "y": 2421,
+       "width": 77,
+       "height": 28
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "Lottie 动效",
+      "box": {
+       "x": 767,
+       "y": 2490,
+       "width": 77,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "750",
+      "box": {
+       "x": 1197,
+       "y": 2484,
+       "width": 43,
+       "height": 28
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "同一个库，手机和网页都有。",
+      "box": {
+       "x": 40,
+       "y": 2723,
+       "width": 792,
+       "height": 54
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "每张图都是真实查询此刻返回的第一条结果。",
+      "box": {
+       "x": 856,
+       "y": 2749,
+       "width": 384,
+       "height": 28
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "checkout steps",
+      "box": {
+       "x": 40,
+       "y": 3168,
+       "width": 553,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "LWN Checkout Steps",
+      "box": {
+       "x": 40,
+       "y": 3197,
+       "width": 132,
+       "height": 18
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "web",
+      "box": {
+       "x": 178,
+       "y": 3195,
+       "width": 36,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "E, LWN Pro",
+      "box": {
+       "x": 154,
+       "y": 2845,
+       "width": 44,
+       "height": 14
+      },
+      "confidence": 0.803,
+      "source": "ocr"
+     },
+     {
+      "text": "1O:6",
+      "box": {
+       "x": 638,
+       "y": 2850,
+       "width": 26,
+       "height": 16
+      },
+      "confidence": 0.615,
+      "source": "ocr"
+     },
+     {
+      "text": "Small habits can change",
+      "box": {
+       "x": 953,
+       "y": 2875,
+       "width": 268,
+       "height": 31
+      },
+      "confidence": 0.938,
+      "source": "ocr"
+     },
+     {
+      "text": "TrytheWooCommercemulti-stepcheckout",
+      "box": {
+       "x": 166,
+       "y": 2892,
+       "width": 304,
+       "height": 17
+      },
+      "confidence": 0.902,
+      "source": "ocr"
+     },
+     {
+      "text": "BOSEQC35II",
+      "box": {
+       "x": 725,
+       "y": 2893,
+       "width": 86,
+       "height": 14
+      },
+      "confidence": 0.824,
+      "source": "ocr"
+     },
+     {
+      "text": "more than you think.",
+      "box": {
+       "x": 954,
+       "y": 2908,
+       "width": 224,
+       "height": 23
+      },
+      "confidence": 0.902,
+      "source": "ocr"
+     },
+     {
+      "text": "Editors",
+      "box": {
+       "x": 1036,
+       "y": 2992,
+       "width": 37,
+       "height": 14
+      },
+      "confidence": 0.84,
+      "source": "ocr"
+     }
+    ],
+    "imageUrl": "media/uiycs-site/section-04.webp",
+    "width": 1280,
+    "height": 800,
+    "scrollY": 2400
+   },
+   {
+    "id": "section-05",
+    "title": "{ \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 }",
+    "text": "checkout steps LWN Checkout Steps web onboarding Bose Connect ios habit tracker Habitify android 三个工具，返回的都是文件。 换一个标签，看它实际拿回什么。 find_ui_references find_ui_materials get_pack_detail 请求 { \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 } 返回 LWN Checkout Steps",
+    "lines": [
+     {
+      "text": "checkout steps",
+      "box": {
+       "x": 40,
+       "y": 3168,
+       "width": 553,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "LWN Checkout Steps",
+      "box": {
+       "x": 40,
+       "y": 3197,
+       "width": 132,
+       "height": 18
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "web",
+      "box": {
+       "x": 178,
+       "y": 3195,
+       "width": 36,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "onboarding",
+      "box": {
+       "x": 617,
+       "y": 3389,
+       "width": 300,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "Bose Connect",
+      "box": {
+       "x": 617,
+       "y": 3418,
+       "width": 88,
+       "height": 18
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "ios",
+      "box": {
+       "x": 711,
+       "y": 3416,
+       "width": 29,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "habit tracker",
+      "box": {
+       "x": 940,
+       "y": 3468,
+       "width": 300,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "Habitify",
+      "box": {
+       "x": 940,
+       "y": 3496,
+       "width": 49,
+       "height": 18
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "android",
+      "box": {
+       "x": 996,
+       "y": 3494,
+       "width": 57,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "三个工具，返回的都是文件。",
+      "box": {
+       "x": 40,
+       "y": 3709,
+       "width": 792,
+       "height": 54
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "换一个标签，看它实际拿回什么。",
+      "box": {
+       "x": 856,
+       "y": 3735,
+       "width": 384,
+       "height": 28
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "find_ui_references",
+      "box": {
+       "x": 40,
+       "y": 3827,
+       "width": 203,
+       "height": 45
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "find_ui_materials",
+      "box": {
+       "x": 251,
+       "y": 3827,
+       "width": 193,
+       "height": 45
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "get_pack_detail",
+      "box": {
+       "x": 452,
+       "y": 3827,
+       "width": 174,
+       "height": 45
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "请求",
+      "box": {
+       "x": 73,
+       "y": 3929,
+       "width": 435,
+       "height": 20
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "{ \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 }",
+      "box": {
+       "x": 73,
+       "y": 3973,
+       "width": 435,
+       "height": 128
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "返回",
+      "box": {
+       "x": 572,
+       "y": 3929,
+       "width": 635,
+       "height": 20
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "LWN Checkout Steps",
+      "box": {
+       "x": 572,
+       "y": 3973,
+       "width": 635,
+       "height": 29
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "口 uiycs",
+      "box": {
+       "x": 38,
+       "y": 3220,
+       "width": 84,
+       "height": 27
+      },
+      "confidence": 0.731,
+      "source": "ocr"
+     },
+     {
+      "text": "为什么",
+      "box": {
+       "x": 494,
+       "y": 3220,
+       "width": 49,
+       "height": 21
+      },
+      "confidence": 0.745,
+      "source": "ocr"
+     },
+     {
+      "text": "规模",
+      "box": {
+       "x": 568,
+       "y": 3220,
+       "width": 36,
+       "height": 22
+      },
+      "confidence": 0.666,
+      "source": "ocr"
+     },
+     {
+      "text": "采集",
+      "box": {
+       "x": 688,
+       "y": 3220,
+       "width": 36,
+       "height": 22
+      },
+      "confidence": 0.665,
+      "source": "ocr"
+     },
      {
       "text": "安装",
       "box": {
-       "x": 80,
-       "y": 1977,
-       "width": 418,
+       "x": 748,
+       "y": 3220,
+       "width": 36,
+       "height": 22
+      },
+      "confidence": 0.666,
+      "source": "ocr"
+     },
+     {
+      "text": "工具",
+      "box": {
+       "x": 629,
+       "y": 3222,
+       "width": 34,
+       "height": 19
+      },
+      "confidence": 0.653,
+      "source": "ocr"
+     },
+     {
+      "text": "查看安装",
+      "box": {
+       "x": 1168,
+       "y": 3220,
+       "width": 64,
+       "height": 24
+      },
+      "confidence": 0.701,
+      "source": "ocr"
+     },
+     {
+      "text": "AS FEATURED IN",
+      "box": {
+       "x": 1051,
+       "y": 3288,
+       "width": 80,
+       "height": 14
+      },
+      "confidence": 0.924,
+      "source": "ocr"
+     },
+     {
+      "text": "tom'sgude BUSINESSINSIDER",
+      "box": {
+       "x": 973,
+       "y": 3308,
+       "width": 235,
        "height": 21
       },
-      "confidence": 1.0,
-      "source": "dom"
+      "confidence": 0.855,
+      "source": "ocr"
      },
      {
-      "text": "两个文件，一个环境变量。",
+      "text": "Drag to connect",
       "box": {
-       "x": 80,
-       "y": 2010,
-       "width": 418,
-       "height": 46
+       "x": 723,
+       "y": 3322,
+       "width": 84,
+       "height": 19
+      },
+      "confidence": 0.903,
+      "source": "ocr"
+     },
+     {
+      "text": "techradar zapier",
+      "box": {
+       "x": 971,
+       "y": 3333,
+       "width": 147,
+       "height": 25
+      },
+      "confidence": 0.873,
+      "source": "ocr"
+     },
+     {
+      "text": "Aopoftheday",
+      "box": {
+       "x": 1131,
+       "y": 3332,
+       "width": 73,
+       "height": 17
+      },
+      "confidence": 0.8,
+      "source": "ocr"
+     },
+     {
+      "text": "100+-countries",
+      "box": {
+       "x": 1138,
+       "y": 3345,
+       "width": 53,
+       "height": 10
+      },
+      "confidence": 0.89,
+      "source": "ocr"
+     }
+    ],
+    "imageUrl": "media/uiycs-site/section-05.webp",
+    "width": 1280,
+    "height": 800,
+    "scrollY": 3200
+   },
+   {
+    "id": "section-06",
+    "title": "{ \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 }",
+    "text": "{ \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 } 按包名、组件名和每屏文字做加权匹配，返回配色、排版和截图的本地路径。 LWN Checkout Steps palette · typography · geometry views[0].label = \"Multi-step checkout demo\" views[0].image = …/lwn-checkout-steps/thumb.webp fullPage · poster · motion",
+    "lines": [
+     {
+      "text": "{ \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 }",
+      "box": {
+       "x": 73,
+       "y": 3973,
+       "width": 435,
+       "height": 128
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "不用 pip install。不用 API key。server 只读本地文件，经 stdio 应答。",
+      "text": "按包名、组件名和每屏文字做加权匹配，返回配色、排版和截图的本地路径。",
       "box": {
-       "x": 864,
-       "y": 1975,
-       "width": 336,
+       "x": 73,
+       "y": 4125,
+       "width": 435,
        "height": 50
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "克隆并构建",
+      "text": "LWN Checkout Steps",
       "box": {
-       "x": 137,
-       "y": 2091,
-       "width": 443,
-       "height": 26
+       "x": 572,
+       "y": 3973,
+       "width": 635,
+       "height": 29
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "采集器按层从各自的公开源拉取，索引构建器随后遍历文件系统。",
+      "text": "palette · typography · geometry",
       "box": {
-       "x": 137,
-       "y": 2123,
-       "width": 443,
-       "height": 24
+       "x": 572,
+       "y": 4026,
+       "width": 635,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "python tools/collect_icons.py",
+      "text": "views[0].label = \"Multi-step checkout demo\"",
       "box": {
-       "x": 137,
-       "y": 2160,
-       "width": 211,
-       "height": 16
+       "x": 572,
+       "y": 4064,
+       "width": 635,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "→ 五分钟内拿到 27,278 个 SVG。",
+      "text": "views[0].image = …/lwn-checkout-steps/thumb.webp",
       "box": {
-       "x": 137,
-       "y": 2155,
-       "width": 443,
-       "height": 24
+       "x": 572,
+       "y": 4102,
+       "width": 635,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "指向数据",
+      "text": "fullPage · poster · motion",
       "box": {
-       "x": 137,
-       "y": 2206,
-       "width": 443,
-       "height": 26
+       "x": 572,
+       "y": 4140,
+       "width": 635,
+       "height": 38
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "只有一个变量：",
+      "text": "E, LWN Pro",
       "box": {
-       "x": 137,
-       "y": 2238,
-       "width": 443,
-       "height": 49
+       "x": 703,
+       "y": 4224,
+       "width": 49,
+       "height": 14
+      },
+      "confidence": 0.73,
+      "source": "ocr"
+     },
+     {
+      "text": "TrytheWooCommercemulti-stepcheckout",
+      "box": {
+       "x": 716,
+       "y": 4276,
+       "width": 350,
+       "height": 20
+      },
+      "confidence": 0.92,
+      "source": "ocr"
+     },
+     {
+      "text": "vhathappensin Theblockceditorona fealstor",
+      "box": {
+       "x": 831,
+       "y": 4322,
+       "width": 116,
+       "height": 7
+      },
+      "confidence": 0.809,
+      "source": "ocr"
+     },
+     {
+      "text": "Contactinformation",
+      "box": {
+       "x": 708,
+       "y": 4457,
+       "width": 61,
+       "height": 10
+      },
+      "confidence": 0.917,
+      "source": "ocr"
+     }
+    ],
+    "imageUrl": "media/uiycs-site/section-06.webp",
+    "width": 1280,
+    "height": 800,
+    "scrollY": 4000
+   },
+   {
+    "id": "section-07",
+    "title": "git clone https://github.com/Jensen-Yao/uiycs.git cd uiycs export UIYC",
+    "text": "自己的站点，一条命令采进来。 采集器按 800 像素分段截图，从页面结构里取配色、排版和每行文字。 python tools/capture_site.py https://你的站点 --name \"你的产品\" 每段记下自己在页面上的位置，首尾相接，能拼回完整的一页。 section-01 section-02 section-03 section-04 三步接上。 01 克隆，设好数据目录 02 装三个示例包，建索引 03 注册到你的客户端 step-1 复制 git clone https://github.com/Jensen-Yao/uiycs.git cd uiycs export UIYCS_HOME=\"$PWD\"",
+    "lines": [
+     {
+      "text": "自己的站点，一条命令采进来。",
+      "box": {
+       "x": 40,
+       "y": 4800,
+       "width": 663,
+       "height": 108
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "UIYCS_HOME",
+      "text": "采集器按 800 像素分段截图，从页面结构里取配色、排版和每行文字。",
       "box": {
-       "x": 232,
-       "y": 2243,
-       "width": 81,
-       "height": 16
+       "x": 40,
+       "y": 4908,
+       "width": 663,
+       "height": 28
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "。默认取仓库根，从",
+      "text": "python tools/capture_site.py https://你的站点",
       "box": {
-       "x": 137,
-       "y": 2238,
-       "width": 443,
-       "height": 49
+       "x": 40,
+       "y": 4952,
+       "width": 663,
+       "height": 74
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "tools/",
+      "text": "--name",
       "box": {
-       "x": 436,
-       "y": 2243,
-       "width": 53,
-       "height": 16
+       "x": 520,
+       "y": 4978,
+       "width": 58,
+       "height": 21
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "里运行时自动上溯一级。",
+      "text": "\"你的产品\"",
       "box": {
-       "x": 137,
-       "y": 2238,
-       "width": 443,
-       "height": 49
+       "x": 587,
+       "y": 4978,
+       "width": 83,
+       "height": 21
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "注册 server",
+      "text": "每段记下自己在页面上的位置，首尾相接，能拼回完整的一页。",
       "box": {
-       "x": 137,
-       "y": 2313,
-       "width": 443,
-       "height": 26
+       "x": 40,
+       "y": 5042,
+       "width": 663,
+       "height": 25
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "任何支持 stdio MCP 的客户端都能接。Claude Code、Cursor、Codex、ZCode、DSH——同样三行配置。",
+      "text": "section-01",
       "box": {
-       "x": 137,
-       "y": 2346,
-       "width": 443,
-       "height": 49
+       "x": 909,
+       "y": 4808,
+       "width": 78,
+       "height": 21
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "装上 skill",
+      "text": "section-02",
       "box": {
-       "x": 137,
-       "y": 2420,
-       "width": 443,
-       "height": 26
+       "x": 1154,
+       "y": 4808,
+       "width": 78,
+       "height": 21
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "cp -r skill/uiycs-ui ~/.agents/skills/",
+      "text": "section-03",
       "box": {
-       "x": 137,
-       "y": 2458,
-       "width": 273,
-       "height": 16
+       "x": 909,
+       "y": 4968,
+       "width": 78,
+       "height": 21
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "skill 是一套工作流，不是依赖。没有 server 它会优雅降级。",
+      "text": "section-04",
       "box": {
-       "x": 137,
-       "y": 2485,
-       "width": 443,
-       "height": 24
+       "x": 1154,
+       "y": 4968,
+       "width": 78,
+       "height": 21
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": ".mcp.json",
+      "text": "三步接上。",
       "box": {
-       "x": 639,
-       "y": 2103,
-       "width": 82,
-       "height": 31
+       "x": 40,
+       "y": 5295,
+       "width": 473,
+       "height": 54
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "config.toml",
+      "text": "01",
       "box": {
-       "x": 729,
-       "y": 2103,
-       "width": 96,
-       "height": 31
+       "x": 40,
+       "y": 5380,
+       "width": 32,
+       "height": 17
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "验证",
+      "text": "克隆，设好数据目录",
       "box": {
-       "x": 833,
-       "y": 2103,
-       "width": 46,
-       "height": 31
+       "x": 88,
+       "y": 5373,
+       "width": 425,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "02",
+      "box": {
+       "x": 40,
+       "y": 5454,
+       "width": 32,
+       "height": 17
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "装三个示例包，建索引",
+      "box": {
+       "x": 88,
+       "y": 5447,
+       "width": 425,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "03",
+      "box": {
+       "x": 40,
+       "y": 5528,
+       "width": 32,
+       "height": 17
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "注册到你的客户端",
+      "box": {
+       "x": 88,
+       "y": 5521,
+       "width": 425,
+       "height": 25
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "step-1",
+      "box": {
+       "x": 601,
+       "y": 5308,
+       "width": 47,
+       "height": 20
       },
       "confidence": 1.0,
       "source": "dom"
@@ -1798,197 +2315,461 @@
      {
       "text": "复制",
       "box": {
-       "x": 1145,
-       "y": 2106,
-       "width": 40,
-       "height": 25
+       "x": 1174,
+       "y": 5303,
+       "width": 50,
+       "height": 32
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"mcpServers\"",
+      "text": "git clone https://github.com/Jensen-Yao/uiycs.git cd uiycs export UIYCS_HOME=\"$PWD\"",
       "box": {
-       "x": 656,
-       "y": 2192,
-       "width": 75,
-       "height": 14
+       "x": 577,
+       "y": 5344,
+       "width": 663,
+       "height": 127
       },
       "confidence": 1.0,
       "source": "dom"
-     },
+     }
+    ],
+    "imageUrl": "media/uiycs-site/section-07.webp",
+    "width": 1280,
+    "height": 800,
+    "scrollY": 4800
+   },
+   {
+    "id": "section-08",
+    "title": "每层都写明来处和许可。",
+    "text": "每层都写明来处和许可。 来源 许可 参考包 采集器从公开页面采集 版权归各产品方，只作参考 网页字体 Google Fonts OFL、Apache-2.0 免费商用字体 Fontshare ITF FFL、SIL OFL 中文字体 思源黑体、思源宋体、霞鹜文楷 OFL 图标 lucide · heroicons · Material Symbols ISC · MIT · Apache-2.0 动效 LottieFiles 免费层 社区免费许可、MIT",
+    "lines": [
      {
-      "text": ": {",
+      "text": "每层都写明来处和许可。",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 40,
+       "y": 5731,
+       "width": 1200,
+       "height": 54
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"uiycs\"",
+      "text": "来源",
       "box": {
-       "x": 669,
-       "y": 2215,
-       "width": 44,
-       "height": 14
+       "x": 307,
+       "y": 5833,
+       "width": 553,
+       "height": 37
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": ": {",
+      "text": "许可",
       "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
+       "x": 861,
+       "y": 5833,
+       "width": 379,
+       "height": 37
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"command\"",
+      "text": "参考包",
       "box": {
-       "x": 681,
-       "y": 2238,
-       "width": 57,
-       "height": 14
+       "x": 40,
+       "y": 5870,
+       "width": 267,
+       "height": 79
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "\"python\"",
+      "text": "采集器从公开页面采集",
+      "box": {
+       "x": 307,
+       "y": 5870,
+       "width": 553,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "版权归各产品方，只作参考",
+      "box": {
+       "x": 861,
+       "y": 5870,
+       "width": 379,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "网页字体",
+      "box": {
+       "x": 40,
+       "y": 5949,
+       "width": 267,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "Google Fonts",
+      "box": {
+       "x": 307,
+       "y": 5949,
+       "width": 553,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "OFL、Apache-2.0",
+      "box": {
+       "x": 861,
+       "y": 5949,
+       "width": 379,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "免费商用字体",
+      "box": {
+       "x": 40,
+       "y": 6027,
+       "width": 267,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "Fontshare",
+      "box": {
+       "x": 307,
+       "y": 6027,
+       "width": 553,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "ITF FFL、SIL OFL",
+      "box": {
+       "x": 861,
+       "y": 6027,
+       "width": 379,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "中文字体",
+      "box": {
+       "x": 40,
+       "y": 6106,
+       "width": 267,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "思源黑体、思源宋体、霞鹜文楷",
+      "box": {
+       "x": 307,
+       "y": 6106,
+       "width": 553,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "OFL",
+      "box": {
+       "x": 861,
+       "y": 6106,
+       "width": 379,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "图标",
+      "box": {
+       "x": 40,
+       "y": 6185,
+       "width": 267,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "lucide · heroicons · Material Symbols",
+      "box": {
+       "x": 307,
+       "y": 6185,
+       "width": 553,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "ISC · MIT · Apache-2.0",
+      "box": {
+       "x": 861,
+       "y": 6185,
+       "width": 379,
+       "height": 79
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "动效",
+      "box": {
+       "x": 40,
+       "y": 6264,
+       "width": 267,
+       "height": 78
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "LottieFiles 免费层",
+      "box": {
+       "x": 307,
+       "y": 6264,
+       "width": 553,
+       "height": 78
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "社区免费许可、MIT",
+      "box": {
+       "x": 861,
+       "y": 6264,
+       "width": 379,
+       "height": 78
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "口 uiycs",
+      "box": {
+       "x": 37,
+       "y": 5618,
+       "width": 86,
+       "height": 31
+      },
+      "confidence": 0.695,
+      "source": "ocr"
+     },
+     {
+      "text": "为什么",
+      "box": {
+       "x": 495,
+       "y": 5620,
+       "width": 47,
+       "height": 22
+      },
+      "confidence": 0.747,
+      "source": "ocr"
+     },
+     {
+      "text": "规模",
+      "box": {
+       "x": 568,
+       "y": 5620,
+       "width": 36,
+       "height": 22
+      },
+      "confidence": 0.666,
+      "source": "ocr"
+     },
+     {
+      "text": "工具",
+      "box": {
+       "x": 629,
+       "y": 5622,
+       "width": 33,
+       "height": 19
+      },
+      "confidence": 0.631,
+      "source": "ocr"
+     },
+     {
+      "text": "采集",
+      "box": {
+       "x": 689,
+       "y": 5622,
+       "width": 33,
+       "height": 19
+      },
+      "confidence": 0.66,
+      "source": "ocr"
+     },
+     {
+      "text": "安装",
       "box": {
        "x": 750,
-       "y": 2238,
-       "width": 50,
-       "height": 14
+       "y": 5622,
+       "width": 32,
+       "height": 19
       },
-      "confidence": 1.0,
-      "source": "dom"
+      "confidence": 0.658,
+      "source": "ocr"
      },
      {
-      "text": "\"args\"",
+      "text": "查看安装",
       "box": {
-       "x": 681,
-       "y": 2261,
-       "width": 38,
-       "height": 14
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": ": [",
-      "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "\"/path/to/uiycs/mcp_server.py\"",
-      "box": {
-       "x": 738,
-       "y": 2261,
-       "width": 189,
-       "height": 14
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "],",
-      "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "\"env\"",
-      "box": {
-       "x": 681,
-       "y": 2285,
-       "width": 31,
-       "height": 14
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": ": {",
-      "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "\"UIYCS_HOME\"",
-      "box": {
-       "x": 738,
-       "y": 2285,
-       "width": 75,
-       "height": 14
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "\"/path/to/uiycs\"",
-      "box": {
-       "x": 826,
-       "y": 2285,
-       "width": 101,
-       "height": 14
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "} } } }",
-      "box": {
-       "x": 643,
-       "y": 2169,
-       "width": 296,
-       "height": 199
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "uiycs — MIT。随附的字体、图标与动效保留各自的许可。",
-      "box": {
-       "x": 80,
-       "y": 2637,
-       "width": 331,
-       "height": 55
-      },
-      "confidence": 1.0,
-      "source": "dom"
-     },
-     {
-      "text": "本页面由",
-      "box": {
-       "x": 80,
-       "y": 2667,
-       "width": 328,
+       "x": 1167,
+       "y": 5620,
+       "width": 64,
        "height": 24
+      },
+      "confidence": 0.799,
+      "source": "ocr"
+     }
+    ],
+    "imageUrl": "media/uiycs-site/section-08.webp",
+    "width": 1280,
+    "height": 800,
+    "scrollY": 5600
+   },
+   {
+    "id": "section-09",
+    "title": "还有一份告诉 agent 何时该查的流程。",
+    "text": "还有一份告诉 agent 何时该查的流程。 uiycs-ui 是四步： 找参考 定方向 照图实现 渲染对比 先装三个示例包，就能搜。 打开 GitHub 仓库 代码 MIT。字体、图标和动效保留各自的许可。 本页由 uiycs-ui 流程制作。 版式、字体和配色由 design-taste-frontend 技能的脚本确定 仓库 数据来源 MCP 参考",
+    "lines": [
+     {
+      "text": "还有一份告诉 agent 何时该查的流程。",
+      "box": {
+       "x": 40,
+       "y": 6502,
+       "width": 663,
+       "height": 108
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "uiycs-ui 是四步：",
+      "box": {
+       "x": 767,
+       "y": 6566,
+       "width": 473,
+       "height": 28
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "找参考",
+      "box": {
+       "x": 40,
+       "y": 6722,
+       "width": 106,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "定方向",
+      "box": {
+       "x": 197,
+       "y": 6722,
+       "width": 106,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "照图实现",
+      "box": {
+       "x": 355,
+       "y": 6722,
+       "width": 142,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "渲染对比",
+      "box": {
+       "x": 548,
+       "y": 6722,
+       "width": 142,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "先装三个示例包，就能搜。",
+      "box": {
+       "x": 40,
+       "y": 6892,
+       "width": 649,
+       "height": 54
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "打开 GitHub 仓库",
+      "box": {
+       "x": 767,
+       "y": 6902,
+       "width": 473,
+       "height": 44
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "代码 MIT。字体、图标和动效保留各自的许可。",
+      "box": {
+       "x": 40,
+       "y": 7091,
+       "width": 967,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "本页由",
+      "box": {
+       "x": 40,
+       "y": 7122,
+       "width": 42,
+       "height": 18
       },
       "confidence": 1.0,
       "source": "dom"
@@ -1996,21 +2777,32 @@
      {
       "text": "uiycs-ui",
       "box": {
-       "x": 133,
-       "y": 2671,
+       "x": 85,
+       "y": 7123,
        "width": 62,
-       "height": 16
+       "height": 17
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "skill 一次生成 · 第一版 33 KB / ≈30 秒",
+      "text": "流程制作。",
       "box": {
-       "x": 80,
-       "y": 2667,
-       "width": 328,
-       "height": 24
+       "x": 151,
+       "y": 7122,
+       "width": 70,
+       "height": 18
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "版式、字体和配色由 design-taste-frontend 技能的脚本确定",
+      "box": {
+       "x": 40,
+       "y": 7122,
+       "width": 310,
+       "height": 40
       },
       "confidence": 1.0,
       "source": "dom"
@@ -2018,21 +2810,21 @@
      {
       "text": "仓库",
       "box": {
-       "x": 1063,
-       "y": 2641,
-       "width": 26,
-       "height": 16
+       "x": 1031,
+       "y": 7091,
+       "width": 28,
+       "height": 22
       },
       "confidence": 1.0,
       "source": "dom"
      },
      {
-      "text": "数据源",
+      "text": "数据来源",
       "box": {
-       "x": 1096,
-       "y": 2641,
-       "width": 39,
-       "height": 16
+       "x": 1091,
+       "y": 7091,
+       "width": 56,
+       "height": 22
       },
       "confidence": 1.0,
       "source": "dom"
@@ -2040,103 +2832,457 @@
      {
       "text": "MCP 参考",
       "box": {
-       "x": 1141,
-       "y": 2641,
-       "width": 59,
-       "height": 16
+       "x": 1179,
+       "y": 7091,
+       "width": 61,
+       "height": 22
       },
       "confidence": 1.0,
       "source": "dom"
+     },
+     {
+      "text": "uiycs",
+      "box": {
+       "x": 37,
+       "y": 6418,
+       "width": 85,
+       "height": 30
+      },
+      "confidence": 0.848,
+      "source": "ocr"
+     },
+     {
+      "text": "为什么",
+      "box": {
+       "x": 495,
+       "y": 6421,
+       "width": 47,
+       "height": 21
+      },
+      "confidence": 0.748,
+      "source": "ocr"
+     },
+     {
+      "text": "规模",
+      "box": {
+       "x": 570,
+       "y": 6422,
+       "width": 32,
+       "height": 19
+      },
+      "confidence": 0.665,
+      "source": "ocr"
+     },
+     {
+      "text": "工具",
+      "box": {
+       "x": 630,
+       "y": 6422,
+       "width": 32,
+       "height": 19
+      },
+      "confidence": 0.59,
+      "source": "ocr"
+     },
+     {
+      "text": "采集",
+      "box": {
+       "x": 690,
+       "y": 6422,
+       "width": 32,
+       "height": 19
+      },
+      "confidence": 0.641,
+      "source": "ocr"
+     },
+     {
+      "text": "安装",
+      "box": {
+       "x": 750,
+       "y": 6422,
+       "width": 32,
+       "height": 19
+      },
+      "confidence": 0.541,
+      "source": "ocr"
+     },
+     {
+      "text": "查看安装",
+      "box": {
+       "x": 1168,
+       "y": 6422,
+       "width": 62,
+       "height": 21
+      },
+      "confidence": 0.795,
+      "source": "ocr"
      }
     ],
-    "imageUrl": "media/uiycs-site/section-04.webp",
+    "imageUrl": "media/uiycs-site/section-09.webp",
     "width": 1280,
     "height": 800,
-    "scrollY": 1945
+    "scrollY": 6400
+   },
+   {
+    "id": "section-10",
+    "title": "还有一份告诉 agent 何时该查的流程。",
+    "text": "还有一份告诉 agent 何时该查的流程。 uiycs-ui 是四步： 找参考 定方向 照图实现 渲染对比 先装三个示例包，就能搜。 打开 GitHub 仓库 代码 MIT。字体、图标和动效保留各自的许可。 本页由 uiycs-ui 流程制作。 版式、字体和配色由 design-taste-frontend 技能的脚本确定 仓库 数据来源 MCP 参考",
+    "lines": [
+     {
+      "text": "还有一份告诉 agent 何时该查的流程。",
+      "box": {
+       "x": 40,
+       "y": 6502,
+       "width": 663,
+       "height": 108
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "uiycs-ui 是四步：",
+      "box": {
+       "x": 767,
+       "y": 6566,
+       "width": 473,
+       "height": 28
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "找参考",
+      "box": {
+       "x": 40,
+       "y": 6722,
+       "width": 106,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "定方向",
+      "box": {
+       "x": 197,
+       "y": 6722,
+       "width": 106,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "照图实现",
+      "box": {
+       "x": 355,
+       "y": 6722,
+       "width": 142,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "渲染对比",
+      "box": {
+       "x": 548,
+       "y": 6722,
+       "width": 142,
+       "height": 41
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "先装三个示例包，就能搜。",
+      "box": {
+       "x": 40,
+       "y": 6892,
+       "width": 649,
+       "height": 54
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "打开 GitHub 仓库",
+      "box": {
+       "x": 767,
+       "y": 6902,
+       "width": 473,
+       "height": 44
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "代码 MIT。字体、图标和动效保留各自的许可。",
+      "box": {
+       "x": 40,
+       "y": 7091,
+       "width": 967,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "本页由",
+      "box": {
+       "x": 40,
+       "y": 7122,
+       "width": 42,
+       "height": 18
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "uiycs-ui",
+      "box": {
+       "x": 85,
+       "y": 7123,
+       "width": 62,
+       "height": 17
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "流程制作。",
+      "box": {
+       "x": 151,
+       "y": 7122,
+       "width": 70,
+       "height": 18
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "版式、字体和配色由 design-taste-frontend 技能的脚本确定",
+      "box": {
+       "x": 40,
+       "y": 7122,
+       "width": 310,
+       "height": 40
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "仓库",
+      "box": {
+       "x": 1031,
+       "y": 7091,
+       "width": 28,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "数据来源",
+      "box": {
+       "x": 1091,
+       "y": 7091,
+       "width": 56,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "MCP 参考",
+      "box": {
+       "x": 1179,
+       "y": 7091,
+       "width": 61,
+       "height": 22
+      },
+      "confidence": 1.0,
+      "source": "dom"
+     },
+     {
+      "text": "uiycs",
+      "box": {
+       "x": 37,
+       "y": 6430,
+       "width": 86,
+       "height": 32
+      },
+      "confidence": 0.843,
+      "source": "ocr"
+     },
+     {
+      "text": "为什么",
+      "box": {
+       "x": 495,
+       "y": 6433,
+       "width": 47,
+       "height": 21
+      },
+      "confidence": 0.748,
+      "source": "ocr"
+     },
+     {
+      "text": "规模",
+      "box": {
+       "x": 569,
+       "y": 6434,
+       "width": 33,
+       "height": 19
+      },
+      "confidence": 0.584,
+      "source": "ocr"
+     },
+     {
+      "text": "工具",
+      "box": {
+       "x": 630,
+       "y": 6434,
+       "width": 33,
+       "height": 21
+      },
+      "confidence": 0.666,
+      "source": "ocr"
+     },
+     {
+      "text": "采集",
+      "box": {
+       "x": 690,
+       "y": 6434,
+       "width": 32,
+       "height": 19
+      },
+      "confidence": 0.641,
+      "source": "ocr"
+     },
+     {
+      "text": "安装",
+      "box": {
+       "x": 750,
+       "y": 6434,
+       "width": 32,
+       "height": 19
+      },
+      "confidence": 0.541,
+      "source": "ocr"
+     },
+     {
+      "text": "查看安装",
+      "box": {
+       "x": 1169,
+       "y": 6434,
+       "width": 62,
+       "height": 21
+      },
+      "confidence": 0.799,
+      "source": "ocr"
+     }
+    ],
+    "imageUrl": "media/uiycs-site/section-10.webp",
+    "width": 1280,
+    "height": 800,
+    "scrollY": 6412
    }
   ]
  },
  "typography": [
   {
    "role": "Heading",
-   "family": "Sentient, \"uiycs Serif SC\", \"Noto Serif SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, Georgia, \"Times New Roman\", serif",
-   "size": 52,
+   "family": "\"Funnel Display\", \"Noto Sans SC\", system-ui, sans-serif",
+   "size": 74.24,
    "weight": 400,
-   "lineHeight": 64.48,
-   "letterSpacing": -0.52
+   "lineHeight": 75.72,
+   "letterSpacing": -1.48
   },
   {
    "role": "Subheading",
-   "family": "Sentient, \"uiycs Serif SC\", \"Noto Serif SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, Georgia, \"Times New Roman\", serif",
-   "size": 35,
+   "family": "\"Funnel Display\", \"Noto Sans SC\", system-ui, sans-serif",
+   "size": 49.92,
    "weight": 400,
-   "lineHeight": 46.2,
-   "letterSpacing": -0.17
+   "lineHeight": 53.91,
+   "letterSpacing": -0.4
   },
   {
    "role": "Body",
-   "family": "\"Instrument Sans\", \"uiycs Sans SC\", \"Noto Sans SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
-   "size": 17.5,
+   "family": "\"Funnel Sans\", \"Noto Sans SC\", system-ui, sans-serif",
+   "size": 19.2,
    "weight": 400,
-   "lineHeight": 32.38,
+   "lineHeight": 27.84,
    "letterSpacing": null
   },
   {
    "role": "Button",
-   "family": "\"Instrument Sans\", \"uiycs Sans SC\", \"Noto Sans SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
-   "size": 15,
+   "family": "\"Funnel Sans\", \"Noto Sans SC\", system-ui, sans-serif",
+   "size": 14,
    "weight": 500,
-   "lineHeight": 25.5,
+   "lineHeight": 16.8,
    "letterSpacing": null
   },
   {
    "role": "Nav",
-   "family": "\"Instrument Sans\", \"uiycs Sans SC\", \"Noto Sans SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
-   "size": 16,
-   "weight": 700,
-   "lineHeight": 27.2,
-   "letterSpacing": -0.16
+   "family": "\"Funnel Display\", \"Noto Sans SC\", system-ui, sans-serif",
+   "size": 20,
+   "weight": 400,
+   "lineHeight": 31,
+   "letterSpacing": -0.4
   }
  ],
  "fontFamilies": [
-  "Instrument Sans",
-  "Sentient",
-  "ui-monospace"
+  "Funnel Sans",
+  "Funnel Display",
+  "DM Mono",
+  "Satoshi"
  ],
  "componentNames": [
-  "一个 agent 被要求\"把这个界面做得像个真产品\"时，通常是自己发明一套设计语汇，而不是去看一套。",
-  "从公开源头构建，",
-  ": {",
-  ": {",
+  "Agent 先看见真的，再动手。",
+  "凭记忆做出来的界面，错在三处。",
+  "7,834",
+  "同一个库，手机和网页都有。",
+  "{ \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 }",
+  "{ \"query\": \"checkout steps\", \"platform\": \"web\", \"limit\": 1 }",
+  "git clone https://github.com/Jensen-Yao/uiycs.git cd uiycs export UIYC",
+  "每层都写明来处和许可。",
+  "还有一份告诉 agent 何时该查的流程。",
+  "还有一份告诉 agent 何时该查的流程。",
   "Navigation",
+  "Data table",
+  "Dialog",
+  "Disclosure",
+  "Tabs",
   "Media",
   "Link grid",
-  "Footer",
-  "Cards"
+  "Footer"
  ],
  "patterns": [
   "Navigation",
+  "Data table",
+  "Dialog",
+  "Disclosure",
+  "Tabs",
   "Media",
   "Link grid",
-  "Footer",
-  "Cards"
+  "Footer"
  ],
  "geometry": {
-  "headingWidth": 556,
+  "headingWidth": 631,
   "headingBox": {
-   "width": 556,
-   "height": 129,
-   "x": 80
+   "width": 631,
+   "height": 151,
+   "x": 40
   },
-  "buttonShape": "99px",
+  "buttonShape": "10px",
   "buttonBox": {
-   "width": 131,
-   "height": 46,
-   "x": 80
+   "width": 82,
+   "height": 36,
+   "x": 1158
   },
   "contentWidth": 1280,
   "viewportWidth": 1280,
   "containerMaxWidth": "none"
  },
- "summary": "4 sections · 126 text nodes · 5 patterns"
+ "summary": "10 sections · 128 text nodes · 8 patterns"
 }

@@ -154,20 +154,20 @@ commercial use and embedding; neither permits reselling the font files themselve
 
 ## 5. Static icons — `icons/`
 
-**Scale:** 27,278 SVG / 6,307 unique names / 16.8 MB.
+**Scale:** 27,519 SVG / 6,499 unique names / about 17 MB.
 
 | Set | Count | Style | License |
 |---|---|---|---|
-| lucide | 2,350 | 24px grid, 2px stroke | ISC |
+| lucide | 2,537 | 24px grid, 2px stroke | ISC |
 | heroicons | 1,288 | 16/20/24 solid + 24 outline | MIT |
-| Material Symbols | 23,640 | outlined / rounded / sharp, plus `-fill` variants | Apache-2.0 |
+| Material Symbols | 23,694 | outlined / rounded / sharp, plus `-fill` variants | Apache-2.0 |
 
 **Collectors:** `tools/collect_icons.py` downloads all three straight from npm and GitHub
 tarballs — no API keys, no rate limits:
 
 ```text
-npm  lucide-static                  → package/icons/*.svg
-npm  @material-symbols/svg-400      → package/{outlined,rounded,sharp}/*.svg
+npm  lucide-static 1.96.0             → package/icons/*.svg
+npm  @material-symbols/svg-400 0.51.0  → package/{outlined,rounded,sharp}/*.svg
 gh   tailwindlabs/heroicons (main)  → src/<size>/<style>/*.svg
 ```
 

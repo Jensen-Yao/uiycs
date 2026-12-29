@@ -13,7 +13,7 @@
 <a href="#the-three-tools"><img src="https://img.shields.io/badge/MCP-3_tools-8C8880?style=for-the-badge" alt="3 tools"></a>
 </p>
 
-<p><sub>This page was drafted by the <code>uiycs-ui</code> skill in one pass — first HTML landed in <b>~30s</b> at 33 KB</sub></p>
+<p><sub>Every screenshot, font file, icon and animation on this page is what the library returned for a real query.<br>Code is MIT; bundled material keeps its own licence.</sub></p>
 
 </div>
 
@@ -26,8 +26,8 @@ served from local disk through one MCP server. No account, no token, no network 
 time.
 
 ```text
-685 reference packs   4,223 captured screens   685 motion clips
-217 font families     6,307 icon names         750 Lottie animations
+7,834 reference packs   44,333 captured screens   6,968 motion clips
+217 font families     6,499 icon names         750 Lottie animations
 ```
 
 685 is the size of the library the author maintains, not data bundled in this repository.
@@ -171,9 +171,9 @@ Four `kind` values, each a real search:
 
 | `kind` | Corpus | Returns |
 |---|---|---|
-| `pack` | 685 packs | full design system: palette, typography, geometry, components, screen text |
+| `pack` | 7,834 packs | full design system: palette, typography, geometry, components, screen text |
 | `font` | 217 families | local `.woff2` / `.ttf` paths, weights, italics, license |
-| `icon` | 6,307 names | every matching SVG across lucide, heroicons, Material Symbols |
+| `icon` | 6,499 names | every matching SVG across lucide, heroicons, Material Symbols |
 | `animated_icon` | 750 Lottie files | local path, category, source, license |
 
 ```jsonc
@@ -236,7 +236,7 @@ uiycs/
 │   └── build_pack_index.py
 ├── manifests/
 │   ├── fonts.index.json        217 families, 2,292 files
-│   ├── icons.index.json        6,307 names → 27,278 SVG paths
+│   ├── icons.index.json        6,499 names → 27,519 SVG paths
 │   ├── icons.manifest.json     per-set version / license / source
 │   ├── fontshare.manifest.json 100 families
 │   └── animated-icons.manifest.json

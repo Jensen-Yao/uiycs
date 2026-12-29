@@ -13,7 +13,7 @@
 <a href="#三个工具"><img src="https://img.shields.io/badge/MCP-3_tools-8C8880?style=for-the-badge" alt="3 tools"></a>
 </p>
 
-<p><sub>本页面由 <code>uiycs-ui</code> skill 一次生成 —— 第一版 HTML 约 <b>30 秒</b>落盘，33 KB</sub></p>
+<p><sub>本页的截图、字体文件、图标和动效，都是库对真实查询返回的东西。<br>代码 MIT，随附素材保留各自的许可。</sub></p>
 
 </div>
 
@@ -23,8 +23,8 @@
 `uiycs` 给 agent 三样它通常没有的东西：可以推理的真实产品界面、带许可的字体目录、可搜索的图标与动效库。全部从本地磁盘提供，一个 MCP server 统一出口。不注册、不要 token、查询时不联网。
 
 ```text
-685 个参考包        4,223 张截屏        685 段动效
-217 个字体族        6,307 个图标名      750 个 Lottie 动画
+7,834 个参考包        44,333 张截屏        6,968 段动效
+217 个字体族        6,499 个图标名      750 个 Lottie 动画
 ```
 
 685 是作者自己维护的库的规模，不是仓库里自带的数据。8.4 GB 的素材不进仓库——字体、图标、动效一条命令就能从公开源重建；**参考包由 `tools/capture_site.py` 采集**，你采多少，库里就有多少。仓库另附 3 个采集好的示例包，装进去就能跑通整条链路。
@@ -153,9 +153,9 @@ skill 是一套工作流，不是依赖。它告诉 agent 什么时候该去找�
 
 | `kind` | 语料 | 返回 |
 |---|---|---|
-| `pack` | 685 个包 | 完整设计系统：配色、排版、几何、组件、屏文本 |
+| `pack` | 7,834 个包 | 完整设计系统：配色、排版、几何、组件、屏文本 |
 | `font` | 217 个字族 | 本地 `.woff2` / `.ttf` 路径、字重、斜体、许可 |
-| `icon` | 6,307 个名字 | 跨 lucide、heroicons、Material Symbols 的全部 SVG |
+| `icon` | 6,499 个名字 | 跨 lucide、heroicons、Material Symbols 的全部 SVG |
 | `animated_icon` | 750 个 Lottie | 本地路径、分类、来源、许可 |
 
 ```jsonc
@@ -217,7 +217,7 @@ uiycs/
 │   └── build_pack_index.py
 ├── manifests/
 │   ├── fonts.index.json        217 字族 / 2,292 文件
-│   ├── icons.index.json        6,307 个名字 → 27,278 条 SVG 路径
+│   ├── icons.index.json        6,499 个名字 → 27,519 条 SVG 路径
 │   ├── icons.manifest.json     每套的版本 / 许可 / 来源
 │   ├── fontshare.manifest.json 100 字族
 │   └── animated-icons.manifest.json

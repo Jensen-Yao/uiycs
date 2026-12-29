@@ -78,7 +78,7 @@ def first_existing(slug, names):
 
 
 def load_legacy():
-    """Optional uizze-style metadata, if present. Absent is fine."""
+    """Optional preview metadata (previews.json, rename_map.json), if present. Absent is fine."""
     previews, rename = {}, {}
     p = os.path.join(INDEX, 'previews.json')
     if os.path.exists(p):

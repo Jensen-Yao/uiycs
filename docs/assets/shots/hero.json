@@ -1,0 +1,21 @@
+{
+ "hero": {
+  "query": "billing settings",
+  "platform": "web",
+  "rank": 1,
+  "name": "Faivra",
+  "label": "Workspace billing settings",
+  "file": "result-billing.webp",
+  "source_px": [
+   2880,
+   1620
+  ],
+  "crop": [
+   0,
+   0,
+   2664,
+   1498
+  ]
+ },
+ "checked": "2026-12-29 against index.json count 7834"
+}

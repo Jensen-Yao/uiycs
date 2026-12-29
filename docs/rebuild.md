@@ -83,7 +83,7 @@ filesystem, not a fixed list.
 
 ---
 
-## Icons — 27,278 SVG, ~17 MB, 2–5 min
+## Icons — 27,519 SVG, ~17 MB, 2–5 min
 
 ```bash
 python tools/collect_icons.py             # all three sets
@@ -94,7 +94,7 @@ Downloads complete tarballs rather than per-file requests:
 
 | Set | Source | Size |
 |---|---|---|
-| lucide | `registry.npmjs.org/lucide-static/latest` → `dist.tarball` | 7.4 MB |
+| lucide | `registry.npmjs.org/lucide-static/latest` → `dist.tarball` | 8.2 MB |
 | heroicons | `codeload.github.com/tailwindlabs/heroicons/tar.gz/refs/heads/master` | 0.7 MB |
 | Material Symbols | `registry.npmjs.org/@material-symbols/svg-400/latest` → `dist.tarball` | 1.9 MB |
 
@@ -222,7 +222,7 @@ Expected:
 lottie     entries    750  dangling 0
 fontshare  entries    697  dangling 0
 fonts      entries   2292  dangling 0
-icons      entries  27278  dangling 0
+icons      entries  27519  dangling 0
 ```
 
 A non-zero count means a manifest references a file that is not on disk — either the

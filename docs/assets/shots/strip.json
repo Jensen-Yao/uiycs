@@ -1,0 +1,32 @@
+[
+ {
+  "name": "LWN Checkout Steps",
+  "platform": "web",
+  "query": "checkout steps",
+  "label": "Multi-step checkout demo",
+  "file": "result-lwn-checkout-steps.webp",
+  "w": 720,
+  "h": 405,
+  "kb": 12
+ },
+ {
+  "name": "Bose Connect",
+  "platform": "ios",
+  "query": "onboarding",
+  "label": "Headphone connection",
+  "file": "result-bose-connect.webp",
+  "w": 390,
+  "h": 693,
+  "kb": 7
+ },
+ {
+  "name": "Habitify",
+  "platform": "android",
+  "query": "habit tracker",
+  "label": "Welcome screen",
+  "file": "result-habitify.webp",
+  "w": 390,
+  "h": 795,
+  "kb": 32
+ }
+]

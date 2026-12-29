@@ -1,0 +1,14 @@
+{
+ "packs": 7834,
+ "shots": 44333,
+ "motion": 6968,
+ "families": 217,
+ "icon_names": 6499,
+ "icon_files": 27519,
+ "lottie": 750,
+ "versions": {
+  "lucide": "1.96.0",
+  "heroicons": "master@2026-11",
+  "material-symbols": "0.51.0"
+ }
+}

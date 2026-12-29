@@ -1,0 +1,19 @@
+{
+ "note": "Reference snapshot of the author's local library, for documentation. Not data. Counts are what docs/index.html reads.",
+ "packs": {
+  "total": 7834,
+  "by_platform": {
+   "web": 6889,
+   "ios": 530,
+   "android": 414,
+   "mobile": 1
+  }
+ },
+ "shots": {
+  "screens": 6270,
+  "views": 38063
+ },
+ "screens_with_text": 6056,
+ "text_chars": 1802547,
+ "motion_clips": 6968
+}

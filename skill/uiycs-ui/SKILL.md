@@ -1,6 +1,6 @@
 ---
 name: uiycs-ui
-description: "Build UI from real references instead of invented ones. Calls the local uiycs MCP for captured product screens with extracted design tokens and per-screen OCR text, plus licensed fonts (217 families incl. CJK), icons (6,307 names across four sets) and Lottie animations (750) — every result a local file path with license attached. Use when a UI task needs a concrete reference, a real font file, a specific icon, or a motion asset. Not a review gate — shipping checks belong to anti-ui-slop."
+description: "Build UI from real references instead of invented ones. Calls the local uiycs MCP for captured product screens with extracted design tokens and per-screen OCR text, plus licensed fonts (217 families incl. CJK), icons (6,499 names across four sets) and Lottie animations (750) — every result a local file path with license attached. Use when a UI task needs a concrete reference, a real font file, a specific icon, or a motion asset. Not a review gate — shipping checks belong to anti-ui-slop."
 license: MIT
 metadata:
   author: Jensen Yao
@@ -11,7 +11,7 @@ disable-model-invocation: true
 # uiycs UI
 
 Build interfaces from evidence. The local `uiycs` MCP holds 685 captured products with
-their design tokens, 217 font families, 6,307 icon names and 750 animations — all offline,
+their design tokens, 217 font families, 6,499 icon names and 750 animations — all offline,
 all local files. Use it instead of guessing what a good settings screen, empty state or
 data table looks like.
 

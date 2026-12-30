@@ -1,51 +1,63 @@
-/* uiycs landing page — fonts. All files are local and OFL licensed; see the *-OFL.txt files beside them.
-   Funnel Display (headings) and Funnel Sans (text) are the pairing; DM Mono is for code only.
-   Noto Sans SC is the fallback for Chinese: the Funnel faces carry no Han glyphs, so Chinese text
-   falls through to it by design rather than by accident. */
-@font-face { font-family: "Funnel Display"; font-style: normal; font-weight: 400 700; font-display: swap;
-  src: url("fonts/funnel-display-400700.woff2") format("woff2"); }
-@font-face { font-family: "Funnel Sans"; font-style: normal; font-weight: 400 600; font-display: swap;
-  src: url("fonts/funnel-sans-400600.woff2") format("woff2"); }
+/* uiycs landing page — fonts. Every file here is under the SIL Open Font License; the OFL text sits
+   beside it. No font on this page is under a licence that forbids redistribution.
+
+   Fraunces        headings, Latin
+   Instrument Sans text, Latin
+   Noto Serif SC   headings, Chinese (subset to the characters this page uses)
+   Noto Sans SC    text, Chinese (subset)
+   DM Mono         code
+
+   Both Noto files are subsets. Subsetting is permitted under the OFL and the Reserved Font Names
+   are not used for the subset files in CSS: they are given the names "uiycs Serif SC" and
+   "uiycs Sans SC". */
+
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("fonts/fraunces-400700.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/instrument-400.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/instrument-700.woff2") format("woff2"); }
+@font-face { font-family: "uiycs Serif SC"; font-style: normal; font-weight: 200 900; font-display: swap;
+  src: url("fonts/noto-serif-sc-subset.woff2") format("woff2"); }
+@font-face { font-family: "uiycs Sans SC"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("fonts/noto-sans-sc-subset.woff2") format("woff2"); }
 @font-face { font-family: "DM Mono"; font-style: normal; font-weight: 400; font-display: swap;
   src: url("fonts/dm-mono-400.woff2") format("woff2"); }
 @font-face { font-family: "DM Mono"; font-style: normal; font-weight: 500; font-display: swap;
   src: url("fonts/dm-mono-500.woff2") format("woff2"); }
-/* Subset of Noto Sans SC to the characters this page uses (597), variable weight 100–900. */
-@font-face { font-family: "Noto Sans SC"; font-style: normal; font-weight: 100 900; font-display: swap;
-  src: url("fonts/noto-sans-sc-subset.woff2") format("woff2"); unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF; }
-/* Satoshi is shown in the page as a real file the library returns. Regular and bold, with italics. */
-@font-face { font-family: "Satoshi"; font-style: normal; font-weight: 400; font-display: swap;
-  src: url("fonts/satoshi/400-KFIAZD4RUM.woff2") format("woff2"); }
-@font-face { font-family: "Satoshi"; font-style: italic; font-weight: 400; font-display: swap;
-  src: url("fonts/satoshi/400i-QOMBWPST76.woff2") format("woff2"); }
-@font-face { font-family: "Satoshi"; font-style: normal; font-weight: 700; font-display: swap;
-  src: url("fonts/satoshi/700-GHM6WVH6MI.woff2") format("woff2"); }
-@font-face { font-family: "Satoshi"; font-style: italic; font-weight: 700; font-display: swap;
-  src: url("fonts/satoshi/700i-BKWEE3VKGT.woff2") format("woff2"); }
 
 :root {
-  /* Palette dealt by the taste skill (cool-grey-cobalt), with the page ground and ink
-     matching the screenshots the page shows: near-white ground, near-black ink. */
-  --p-bg: #fcfcfc; --p-surface: #e8e8e8; --p-ink: #0b0c0e; --p-muted: #4a4a4a;
-  --p-accent: #0a18d1; --p-accent-ink: #ffffff; --p-action: #0a18d1; --p-action-ink: #ffffff;
-  --p-inv-bg: #0b0c0e; --p-inv-surface: #28292b; --p-inv-ink: #fcfcfc; --p-inv-muted: #b7b7b7;
+  /* Palette: warm paper, near-black ink, one terracotta accent. The values follow the design
+     contract used for this project's own surfaces (the DESIGN.md that ships with the design skill). */
+  --paper: #F0EEE6;          /* page ground */
+  --paper-2: #E9E6DC;        /* a step down: code strips, quiet fills */
+  --card: #FAF9F5;           /* raised surfaces */
+  --white: #FFFFFF;
+  --ink: #141413;
+  --ink-2: #3D3D3A;
+  --muted: #5C5A54;
+  --faint: #8C8880;
+  --line: #E3DFD4;           /* dividers */
+  --line-2: #D2CDBE;         /* borders on controls */
+  --accent: #D97757;         /* terracotta: one deliberate accent */
+  --accent-ink: #B4573A;     /* the accent on light text, where contrast must hold */
+  --accent-soft: #F3E3DA;    /* a wash of the accent, for a tinted surface */
+  --ink-soft: #F5EDE6;
 
-  --font-display: "Funnel Display", "Noto Sans SC", system-ui, sans-serif;
-  --font-text: "Funnel Sans", "Noto Sans SC", system-ui, sans-serif;
-  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Noto Sans SC", monospace;
+  /* inverse ground, for the one dark section */
+  --inv: #141413; --inv-2: #222220; --inv-ink: #F0EEE6; --inv-muted: #B7B3AA; --inv-line: #2E2E2B;
 
-  /* Type scale: 1440 / 390. Headlines at weight 400; size and tracking carry them, never bold. */
-  --h1: clamp(40px, 5.8vw, 84px);       --h1-lh: 1.02;    --h1-track: -0.02em;
-  --h2: clamp(32px, 3.9vw, 56px);       --h2-lh: 1.08;    --h2-track: -0.008em;
-  --h3: clamp(18px, 1.5vw, 20px);       --h3-lh: 1.3;
-  --lead: clamp(18px, 1.5vw, 20px);     --lead-lh: 1.45;
-  --body: 16px; --body-lh: 1.55;
-  --nav: 14px; --btn: 15px; --small: 13px;
-  --display-weight: 400;
+  --font-display: "Fraunces", "uiycs Serif SC", Georgia, "Songti SC", serif;
+  --font-text: "Instrument Sans", "uiycs Sans SC", system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
-  /* Rhythm: one 8px unit, a wider step at each break. */
-  --u: 8px; --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px; --s8: 128px;
-  --wrap: 1280px; --gutter: clamp(16px, 4vw, 40px); --col: calc((var(--wrap) - 11 * var(--s3)) / 12);
-  --radius: 10px;
+  --h1: clamp(40px, 5.4vw, 74px);   --h1-lh: 1.12;   --h1-track: -0.015em;
+  --h2: clamp(28px, 3.3vw, 44px);   --h2-lh: 1.2;    --h2-track: -0.01em;
+  --h3: 18px;  --lead: clamp(17px, 1.4vw, 20px);  --lead-lh: 1.6;
+  --body: 16px; --body-lh: 1.65;  --nav: 14px;  --btn: 15px;  --small: 13px;
+
+  --r-sm: 8px; --r: 12px; --r-lg: 16px; --r-xl: 24px;
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px; --s8: 128px;
+  --wrap: 1160px; --gutter: clamp(16px, 4vw, 40px);
   --ease: cubic-bezier(.2, .7, .2, 1);
 }

@@ -95,16 +95,21 @@
     // It plays only when asked; under reduced motion it shows one still frame and says so.
     var anim = null, playing = false, btn = document.getElementById('lottie-play'), host = document.getElementById('lottie');
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var say = function (key) { return (PLAYER && PLAYER[key] != null) ? PLAYER[key] : btn.textContent; };
     btn.addEventListener('click', function () {
-      if (anim && playing) { anim.pause(); playing = false; btn.textContent = '播放'; return; }
-      if (anim) { anim.play(); playing = true; btn.textContent = '暂停'; return; }
-      if (!window.bodymovin) { btn.disabled = true; btn.textContent = '播放器未加载'; return; }
+      if (anim && playing) { anim.pause(); playing = false; btn.textContent = say('play'); return; }
+      if (anim) { anim.play(); playing = true; btn.textContent = say('pause'); return; }
+      if (!window.bodymovin) { btn.disabled = true; btn.textContent = say('noPlayer'); return; }
       anim = window.bodymovin.loadAnimation({ container: host, renderer: 'svg', loop: true, autoplay: false, path: 'assets/lottie/success.json' });
       anim.addEventListener('DOMLoaded', function () {
-        if (reduceMotion) { anim.goToAndStop(12, true); btn.disabled = true; btn.textContent = '已按减少动态的设置显示静帧'; return; }
-        anim.play(); playing = true; btn.textContent = '暂停';
+        if (reduceMotion) {
+          // the visitor asked for less motion: show the finished frame and say why, rather than animate
+          anim.goToAndStop((PLAYER && PLAYER.stillFrame) || 12, true);
+          btn.disabled = true; btn.textContent = say('still'); return;
+        }
+        anim.play(); playing = true; btn.textContent = say('pause');
       });
-      anim.addEventListener('data_failed', function () { btn.disabled = true; btn.textContent = '动效文件未加载'; });
+      anim.addEventListener('data_failed', function () { btn.disabled = true; btn.textContent = say('noFile'); });
     });
   }
 
@@ -136,6 +141,7 @@
   var steps = [], stepsBox = document.getElementById('install-steps');
   // what the copy button says, in both states: the page's words until the copy file loads, then its
   var SAY = { idle: '复制', done: '已复制', fail: '请手动选择复制' };
+  var PLAYER = null;   // the play button's words and the still frame it shows under reduced motion
   function selectStep(i, focus) {
     if (!steps.length) return;
     Array.prototype.forEach.call(stepsBox.children, function (b, j) {
@@ -166,6 +172,8 @@
     listsBuilt = true;   // copy and data each call this on arrival: build once, never append twice
     steps = copy.installSteps;
     if (copy.copied) SAY.done = copy.copied;
+    if (copy.copyFail) SAY.fail = copy.copyFail;
+    PLAYER = copy.player || PLAYER;
     steps.forEach(function (s, i) {
       var b = document.createElement('button');
       b.type = 'button'; b.setAttribute('role', 'tab'); b.id = 'step-' + i;

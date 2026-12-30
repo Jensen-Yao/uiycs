@@ -8,14 +8,14 @@
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#0b0c0e">
+<meta name="theme-color" content="#F0EEE6">
 <meta property="og:type" content="website">
 <meta property="og:title" content="uiycs：给 coding agent 的本地界面参考库">
 <meta property="og:description" content="7,834 个真实产品的截图放在本地磁盘上，agent 通过一个 MCP 服务来查。">
 <meta property="og:image" content="assets/preview.webp">
 <meta property="og:locale" content="zh_CN">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/funnel-sans-400600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-400700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/noto-sans-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/uiycs.css">
 <link rel="stylesheet" href="assets/page.css">
@@ -49,35 +49,37 @@
 <main id="main">
   <span id="top"></span>
 
-  <!-- HERO · a request, and the first screenshot the library came back with for it.
-       Words on the dark ground; the result below, whole, at its own 16:9. -->
+  <!-- HERO · the offer in three seconds, then the screenshot the library returns for one query -->
   <section class="hero" aria-labelledby="hero-h">
-    <div class="wrap hero-words">
-      <h1 id="hero-h">Agent 先看见真的，再动手。</h1>
-      <p class="lead">7,834 个真实产品的截图，放在本地磁盘上，agent 通过 MCP 来查。</p>
-      <div class="hero-request">
-        <span class="k">agent 发出的查询</span>
-        <span class="q"><span>billing settings</span><i aria-hidden="true"></i></span>
+    <div class="wrap">
+      <div class="hero-text">
+        <h1 id="hero-h">先看见<em>真的</em>，<br>再动手。</h1>
+        <p class="lead">一个放在本地磁盘上的界面参考库。你的 agent 通过 MCP 查它，拿回来的是带许可的真实文件。</p>
+        <div class="hero-request">
+          <span class="k">agent 发出的查询</span>
+          <span class="q"><span>billing settings</span><i aria-hidden="true"></i></span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#install">查看安装</a>
+          <a class="btn btn--quiet" href="https://github.com/Jensen-Yao/uiycs">GitHub 仓库</a>
+          <span class="hero-fact">查询时不联网，不用账号</span>
+        </div>
       </div>
-      <div class="hero-actions">
-        <a class="btn btn--inverse" href="#install">查看安装</a>
-        <a class="btn btn--ghost" href="https://github.com/Jensen-Yao/uiycs">GitHub 仓库</a>
-        <span class="hero-fact">查询时不联网</span>
+
+      <div class="hero-result">
+        <button class="hero-shot" type="button" id="hero-shot" aria-label="放大看这张截图" aria-haspopup="dialog">
+          <img src="assets/shots/result-billing.webp" width="2664" height="1498" fetchpriority="high"
+               alt="库对这条查询返回的第一张截图：一个工作区的账单设置页，有当前套餐、本期用量和三档套餐对比">
+        </button>
+        <div class="hero-result-cap">
+          <span>库返回的第一条结果 <span class="mono">Faivra · 工作区账单设置</span></span>
+          <span class="hint">点图放大</span>
+        </div>
+        <dialog class="shot-dialog" id="shot-dialog" aria-label="截图大图">
+          <button class="shot-dialog__close" type="button" id="shot-close" aria-label="关闭">×</button>
+          <img src="assets/shots/result-billing.webp" alt="一个工作区的账单设置页：当前套餐、本期用量、三档套餐对比和发票列表" loading="lazy">
+        </dialog>
       </div>
-    </div>
-    <div class="hero-result">
-      <button class="hero-shot" type="button" id="hero-shot" aria-label="放大看这张截图" aria-haspopup="dialog">
-        <img src="assets/shots/result-billing.webp" width="2664" height="1498" fetchpriority="high"
-             alt="库对这条查询返回的第一张截图：一个工作区的账单设置页，有当前套餐、本期用量和三档套餐对比">
-      </button>
-      <div class="hero-result-cap">
-        <span>库返回的第一条结果</span>
-        <span class="mono">Faivra · 工作区账单设置</span>
-      </div>
-      <dialog class="shot-dialog" id="shot-dialog" aria-label="截图大图">
-        <button class="shot-dialog__close" type="button" id="shot-close" aria-label="关闭">×</button>
-        <img src="assets/shots/result-billing.webp" alt="一个工作区的账单设置页：当前套餐、本期用量、三档套餐对比和发票列表" loading="lazy">
-      </dialog>
     </div>
   </section>
 
@@ -86,7 +88,7 @@
     <div class="wrap turn">
       <div class="turn-copy">
         <h2 id="turn-h">凭记忆做出来的界面，错在三处。</h2>
-        <p class="turn-lead">右边是库里一个真实的结算流程，三条都是和它比出来的。</p>
+        <p class="turn-lead">右边是库里一张真实的结算页，三条都是和它比出来的。</p>
         <ul class="turn-list">
           <li class="turn-item is-on" tabindex="0"><span class="n">01</span><span class="phrase">布局是凭空排的</span><span class="cap">没见过真实产品，只能按想象排一个看起来合理的页面。</span></li>
           <li class="turn-item" tabindex="0"><span class="n">02</span><span class="phrase">字体悄悄被换掉了</span><span class="cap">写下一个字体名，用户机器上没有，页面用了别的字。</span></li>
@@ -105,9 +107,9 @@
   <!-- SCALE · one figure dominates; the rest is a small list -->
   <section class="section" id="scale" aria-labelledby="scale-h">
     <div class="wrap">
-      <h2 id="scale-h">7,834<span class="tail">个参考包</span></h2>
-      <p class="lead scale-lead" data-reveal>44,333 张截图。其中 6,056 张带逐屏文字，共约 180 万字，所以按界面上的句子也能搜到。</p>
-      <dl class="scale-list" data-reveal>
+      <h2 id="scale-h" class="scale-num">7,834<span class="scale-unit">个参考包</span></h2>
+      <p class="lead scale-lead">44,333 张截图，其中 6,056 张带逐屏文字。所以按界面上的句子也能搜到。</p>
+      <dl class="scale-list">
         <div><dt>网页</dt><dd>6,889</dd></div>
         <div><dt>iPhone 应用</dt><dd>530</dd></div>
         <div><dt>安卓应用</dt><dd>414</dd></div>
@@ -166,7 +168,7 @@
   "platform": "web",
   "limit": 1
 }</pre>
-          <p>按包名、组件名和每屏文字做加权匹配，返回配色、排版和截图的本地路径。</p>
+          <p>按包名、组件名和每屏文字做加权匹配。</p>
         </div>
         <div class="frame-res">
           <span class="k">返回</span>
@@ -188,14 +190,15 @@
   "query": "satoshi",
   "kind": "font"
 }</pre>
-          <p>四种 kind：font、icon、animated_icon、pack。每个都是真检索，返回的是文件路径。</p>
+          <p>四种 kind：font、icon、animated_icon、pack。</p>
         </div>
         <div class="frame-res">
           <span class="k">返回</span>
           <span class="what">Satoshi 的 8 个文件</span>
           <ul class="files" id="font-files"></ul>
-          <p class="specimen" lang="en">The quick brown fox jumps over <b>the lazy dog</b>. <i>And so does she.</i></p>
-          <span class="note">许可 ITF FFL · 字重 300 到 700，各带斜体</span>
+          <span class="note">许可 ITF FFL，字重 300 到 700，各带斜体。字体文件要从 <a href="https://www.fontshare.com/fonts/satoshi">Fontshare</a> 自己取，这里不附带。</span>
+          <p class="specimen" lang="en">The quick brown fox jumps over <b>the lazy dog</b>.</p>
+          <span class="note">样张用 Instrument Sans 排，不是 Satoshi 本身</span>
 
           <span class="what what--next">arrow-right 的 5 个文件</span>
           <div class="icons-row" id="icon-row"></div>
@@ -205,7 +208,7 @@
           <div class="lottie-box">
             <div id="lottie"></div>
             <div>
-              <button class="btn btn--secondary btn--sm" type="button" id="lottie-play">播放</button>
+              <button class="btn btn--quiet btn--sm" type="button" id="lottie-play">播放</button>
               <span class="note note--block">LottieFiles 社区免费许可</span>
             </div>
           </div>
@@ -218,7 +221,7 @@
           <pre>{
   "id": "lucide-dev"
 }</pre>
-          <p>给 id、slug 或精确名称，返回这个包的配色、排版、交互模式和视图路径。</p>
+          <p>给 id、slug 或精确名称，返回这个包的全部记录。</p>
         </div>
         <div class="frame-res">
           <span class="k">返回</span>
@@ -254,7 +257,7 @@
   </section>
 
   <!-- INSTALL · steps on the left, one code block on the right; both filled from the copy file -->
-  <section class="section inverse" id="install" aria-labelledby="install-h">
+  <section class="section section--dark" id="install" aria-labelledby="install-h">
     <div class="wrap install">
       <div>
         <h2 id="install-h">三步接上。</h2>
@@ -268,7 +271,7 @@
   </section>
 
   <!-- SOURCES · where each layer comes from and under what licence; rows filled from the copy file -->
-  <section class="section inverse section--tight" id="sources" aria-labelledby="sources-h">
+  <section class="section section--dark section--tight" id="sources" aria-labelledby="sources-h">
     <div class="wrap">
       <h2 id="sources-h">每层都写明来处和许可。</h2>
       <table class="src">
@@ -279,26 +282,26 @@
   </section>
 
   <!-- SKILL · the workflow that says when to look: one sentence, four steps in a line -->
-  <section class="section inverse section--tight" id="skill" aria-labelledby="skill-h">
+  <section class="section section--dark section--tight" id="skill" aria-labelledby="skill-h">
     <div class="wrap skill">
       <h2 id="skill-h">还有一份告诉 agent 何时该查的流程。</h2>
-      <p class="lead skill-lead">uiycs-ui 是四步：</p>
+      <p class="lead skill-lead"><span class="mono-name">uiycs-ui</span> 是四步：</p>
       <ol class="flow" id="flow"></ol>
     </div>
   </section>
 
   <!-- CLOSE -->
-  <section class="section inverse section--tight" id="close" aria-labelledby="close-h">
+  <section class="section section--close" id="close" aria-labelledby="close-h">
     <div class="wrap close">
       <h2 id="close-h">先装三个示例包，就能搜。</h2>
-      <a class="btn btn--inverse" href="https://github.com/Jensen-Yao/uiycs">打开 GitHub 仓库</a>
+      <a class="btn btn--primary" href="https://github.com/Jensen-Yao/uiycs">打开 GitHub 仓库</a>
     </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap">
     <div>
-      <p>代码 MIT。字体、图标和动效保留各自的许可。</p>
+      <p>代码 MIT。随附的字体、图标和动效保留各自的许可。</p>
       <p class="made"><span>本页由</span> <span class="mono">uiycs-ui</span> <span>流程制作。</span> <span>版式、字体和配色由 design-taste-frontend 技能的脚本确定</span></p>
     </div>
     <nav aria-label="页脚">

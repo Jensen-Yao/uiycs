@@ -1,39 +1,15 @@
 {
-  "brand": "uiycs",
-  "nav": [
-    [
-      "工具",
-      "#tools"
-    ],
-    [
-      "规模",
-      "#scale"
-    ],
-    [
-      "采集",
-      "#capture"
-    ],
-    [
-      "安装",
-      "#install"
-    ]
-  ],
-  "skip": "跳到正文",
-  "menuLabel": "菜单",
-  "home": "uiycs",
-  "h1": "Agent 先看见真的，再动手。",
-  "lead": "7,834 个真实产品的截图，放在本地磁盘上，agent 通过 MCP 来查。",
-  "fact": "查询时不联网",
+  "_note": "The words of docs/index.html. Tools fill installSteps, sources, skillSteps, the three tools and copied from here at run time; tools/check_page_copy.py fails when a string here is not on the page.",
+  "h1": "先看见真的，<br>再动手。",
+  "lead": "一个放在本地磁盘上的界面参考库。你的 agent 通过 MCP 查它，拿回来的是带许可的真实文件。",
   "queryLabel": "agent 发出的查询",
-  "query": "billing settings",
+  "action": "查看安装",
+  "secondary": "GitHub 仓库",
+  "fact": "查询时不联网，不用账号",
   "resultLabel": "库返回的第一条结果",
   "resultName": "Faivra · 工作区账单设置",
-  "action": "查看安装",
-  "actionHref": "#install",
-  "secondary": "GitHub 仓库",
-  "secondaryHref": "https://github.com/Jensen-Yao/uiycs",
   "turnH2": "凭记忆做出来的界面，错在三处。",
-  "turnLead": "右边是库里一个真实的结算流程，三条都是和它比出来的。",
+  "turnLead": "右边是库里一张真实的结算页，三条都是和它比出来的。",
   "turns": [
     {
       "phrase": "布局是凭空排的",
@@ -48,50 +24,55 @@
       "cap": "凭记忆手写 SVG，和旁边的图标对不上。"
     }
   ],
-  "scaleLead": "其中 6,056 张带逐屏文字，共约 180 万字，所以按界面上的句子也能搜到。",
+  "turnCap": "库里：一个真实的四步结算流程",
+  "scaleH2": "7,834",
+  "scaleUnit": "个参考包",
+  "scaleLead": "44,333 张截图，其中 6,056 张带逐屏文字。所以按界面上的句子也能搜到。",
+  "stripH2": "同一个库，手机和网页都有。",
+  "stripLead": "每张图都是真实查询此刻返回的第一条结果。",
   "strip": [
     {
       "q": "checkout steps",
-      "plat": "web",
-      "name": "LWN Checkout Steps"
+      "name": "LWN Checkout Steps",
+      "plat": "web"
     },
     {
       "q": "onboarding",
-      "plat": "ios",
-      "name": "Bose Connect"
+      "name": "Bose Connect",
+      "plat": "ios"
     },
     {
       "q": "habit tracker",
-      "plat": "android",
-      "name": "Habitify"
+      "name": "Habitify",
+      "plat": "android"
     }
   ],
   "toolsH2": "三个工具，返回的都是文件。",
   "toolsLead": "换一个标签，看它实际拿回什么。",
+  "reqLabel": "请求",
+  "respLabel": "返回",
   "tools": [
     {
       "name": "find_ui_references",
       "req": "{\n  \"query\": \"checkout steps\",\n  \"platform\": \"web\",\n  \"limit\": 1\n}",
-      "what": "LWN Checkout Steps",
-      "body": "按包名、组件名和每屏文字做加权匹配，返回配色、排版和截图的本地路径。"
+      "body": "按包名、组件名和每屏文字做加权匹配。",
+      "what": "LWN Checkout Steps"
     },
     {
       "name": "find_ui_materials",
       "req": "{\n  \"query\": \"satoshi\",\n  \"kind\": \"font\"\n}",
-      "what": "Satoshi 的 8 个文件",
-      "body": "四种 kind：font、icon、animated_icon、pack。每个都是真检索，返回的是文件路径。"
+      "body": "四种 kind：font、icon、animated_icon、pack。",
+      "what": "Satoshi 的 8 个文件"
     },
     {
       "name": "get_pack_detail",
       "req": "{\n  \"id\": \"lucide-dev\"\n}",
-      "what": "Lucide",
-      "body": "给 id、slug 或精确名称，返回这个包的配色、排版、交互模式和视图路径。"
+      "body": "给 id、slug 或精确名称，返回这个包的全部记录。",
+      "what": "Lucide"
     }
   ],
-  "reqLabel": "请求",
-  "respLabel": "返回",
-  "fontTitle": "Satoshi 的 8 个文件",
-  "fontNote": "许可 ITF FFL · 字重 300 到 700，各带斜体",
+  "fontNote": "许可 ITF FFL，字重 300 到 700，各带斜体。字体文件要从 Fontshare 自己取，这里不附带。",
+  "specimenNote": "样张用 Instrument Sans 排，不是 Satoshi 本身",
   "iconTitle": "arrow-right 的 5 个文件",
   "iconNote": "同一个名字，lucide 和 heroicons 的描边、栅格各不相同",
   "lottieTitle": "success 动效",
@@ -99,7 +80,7 @@
   "playLabel": "播放",
   "detailNote": "6 个配色、5 档排版、9 种交互模式，都是从这个包里读出来的。",
   "captureH2": "自己的站点，一条命令采进来。",
-  "captureLead": "采集器按 800 像素分段截图，从页面结构里取配色、排版和每行文字。",
+  "captureLead": "按 800 像素分段截图，从页面结构里取配色、排版和每行文字。",
   "captureCmd": "python tools/capture_site.py https://你的站点 --name \"你的产品\"",
   "captureNote": "每段记下自己在页面上的位置，首尾相接，能拼回完整的一页。",
   "installH2": "三步接上。",
@@ -132,8 +113,8 @@
       "OFL、Apache-2.0"
     ],
     [
-      "免费商用字体",
-      "Fontshare",
+      "Fontshare 字体",
+      "api.fontshare.com",
       "ITF FFL、SIL OFL"
     ],
     [
@@ -161,16 +142,17 @@
   ],
   "closeH2": "先装三个示例包，就能搜。",
   "closeAction": "打开 GitHub 仓库",
-  "closeHref": "https://github.com/Jensen-Yao/uiycs",
-  "footNote": "代码 MIT。字体、图标和动效保留各自的许可。",
+  "footNote": "代码 MIT。随附的字体、图标和动效保留各自的许可。",
   "footMadePrefix": "本页由",
   "footMadeSkill": "uiycs-ui",
-  "footMadeSuffix": "流程制作。",
-  "footMadeFacts": "版式、字体和配色由 design-taste-frontend 技能的脚本确定",
-  "actionText": "查看安装",
-  "secondaryText": "GitHub 仓库",
-  "detailPalette": "配色",
-  "detailType": "排版",
-  "detailPatterns": "交互模式",
-  "detailViews": "视图"
+  "footMadeSuffix": "流程制作",
+  "player": {
+    "play": "播放",
+    "pause": "暂停",
+    "still": "已按减少动态的设置显示静帧",
+    "noPlayer": "播放器未加载",
+    "noFile": "动效文件未加载",
+    "stillFrame": 12
+  },
+  "copyFail": "请手动选择复制"
 }

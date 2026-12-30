@@ -30,8 +30,7 @@ time.
 217 font families     6,499 icon names         750 Lottie animations
 ```
 
-685 is the size of the library the author maintains, not data bundled in this repository.
-The 8.4 GB of payload stays out: fonts, icons and animations rebuild from their public
+7,834 is the size of the library the author maintains, not data bundled in this repository. The ~28 GB of payload stays out: fonts, icons and animations rebuild from their public
 sources with one command each, and **reference packs come from `tools/capture_site.py`** —
 you get as many as you capture. Three captured examples ship in `examples/` so the whole
 chain runs out of the box.
